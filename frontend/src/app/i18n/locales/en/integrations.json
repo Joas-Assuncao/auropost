@@ -1,0 +1,36 @@
+{
+  "title": "Connected channels",
+  "subtitle": "Connect each social network so Auropost can publish on your behalf. You can disconnect anytime.",
+  "backButton": "Back to workspace",
+  "loading": "Loading connected channels...",
+  "notConnected": "Not connected",
+  "connectedAs": "Connected as {{username}}",
+  "actions": {
+    "connect": "Connect",
+    "connecting": "Redirecting...",
+    "disconnect": "Disconnect",
+    "reconnect": "Reconnect"
+  },
+  "reconnect": {
+    "badge": "Reconnection required",
+    "reason": "Reconnect to enable metrics collection for this channel."
+  },
+  "platforms": {
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
+    "twitter": "X (Twitter)",
+    "tiktok": "TikTok"
+  },
+  "toasts": {
+    "connected": "{{platform}} connected successfully.",
+    "disconnected": "{{platform}} disconnected."
+  },
+  "errors": {
+    "startFailed": "Could not start the OAuth flow. Try again.",
+    "disconnectFailed": "Could not disconnect. Try again."
+  },
+  "banners": {
+    "planningRequired": "Connect Instagram or LinkedIn so we can generate your editorial plan."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Preferencias de Cookies",
+  "description": "Usamos cookies para garantizar las funciones esenciales y mejorar tu experiencia. Revisa tus preferencias a continuación.",
+  "privacyLink": "Política de Privacidad",
+  "acceptAll": "Aceptar todos",
+  "rejectNonEssential": "Rechazar no esenciales",
+  "savePreferences": "Guardar preferencias",
+  "customize": "Personalizar",
+  "categories": {
+    "necessary": {
+      "label": "Estrictamente necesarios",
+      "description": "Necesarios para la autenticación y el funcionamiento básico. No se pueden desactivar."
+    },
+    "functional": {
+      "label": "Funcionales",
+      "description": "Almacena preferencias como el idioma seleccionado (i18nextLng)."
+    },
+    "analytics": {
+      "label": "Analytics",
+      "description": "Nos ayuda a entender cómo se usa la app para mejorar funcionalidades. No se venden datos personales."
+    }
+  }
+}

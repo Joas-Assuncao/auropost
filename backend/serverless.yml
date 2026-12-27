@@ -1,0 +1,199 @@
+# "org" ensures this Service is used with the correct Serverless Framework Access Key.
+service: auropost
+
+useDotenv: true
+
+plugins:
+  - serverless-domain-manager
+
+custom:
+  dispatcherRate:
+    prod: rate(5 minutes)
+    dev: rate(1 hour)
+  dispatcherEnabled:
+    prod: "false"
+    dev: "false"
+  cadenceRate:
+    prod: rate(1 hour)
+    dev: rate(6 hours)
+  cadenceEnabled:
+    prod: false
+    dev: true
+  domainEnabled:
+    prod: true
+  # Base URL pública da API — vira o redirect_uri dos OAuth de redes sociais e
+  # precisa bater exatamente com o cadastrado nos apps Meta/LinkedIn.
+  # Stage sem entrada usa apiBaseUrlFallback (host execute-api do HttpApi).
+  apiBaseUrl:
+    prod: https://api.auropost.com
+  apiBaseUrlFallback:
+    Fn::Join:
+      - ""
+      - - "https://"
+        - Ref: HttpApi
+        - ".execute-api."
+        - Ref: "AWS::Region"
+        - ".amazonaws.com"
+  customDomain:
+    domainName: api.auropost.com
+    certificateArn: ${env:API_ACM_CERT_ARN, ''}
+    basePath: ""
+    endpointType: regional
+    apiType: http
+    securityPolicy: tls_1_2
+    createRoute53Record: false
+    enabled: ${self:custom.domainEnabled.${self:provider.stage}, false}
+  deletionProtection:
+    prod: ACTIVE
+    dev: INACTIVE
+    staging: INACTIVE
+  cfnDeletionPolicy:
+    prod: Retain
+    dev: Delete
+    staging: Delete
+  pitr:
+    prod: true
+    dev: false
+    staging: false
+  allowedOrigins:
+    prod:
+      - https://dxxxxxxxxxxxx.cloudfront.net
+      - https://app.auropost.com
+    dev:
+      - http://localhost:5173
+      - https://dxxxxxxxxxxxx.cloudfront.net
+      - https://dev-app.auropost.com
+    dev-2:
+      - http://localhost:5173
+      - https://dxxxxxxxxxxxx.cloudfront.net
+    staging:
+      - http://localhost:5173
+
+provider:
+  name: aws
+  region: sa-east-1
+  runtime: python3.12
+  memorySize: 128
+  stage: ${opt:stage, 'dev'}
+  deploymentBucket:
+    name: ${self:service}-deployments-${self:provider.stage}-${self:provider.region}
+    blockPublicAccess: true
+  environment: ${file(./sls/config/env.yml)}
+  iam:
+    role:
+      statements: ${file(./sls/config/role.yml)}
+  httpApi:
+    cors:
+      allowedOrigins: ${self:custom.allowedOrigins.${self:provider.stage}}
+      allowedHeaders:
+        - Content-Type
+        - Authorization
+        - Cookie
+      allowedMethods:
+        - GET
+        - POST
+        - PATCH
+        - PUT
+        - DELETE
+        - OPTIONS
+      allowCredentials: true
+    metrics: true
+  logs:
+    httpApi: true
+
+package:
+  individually: true
+  excludeDevDependencies: true
+  patterns:
+    - "!.venv/**"
+    - "!tests/**"
+    - "!.pytest_cache/**"
+    - "!.layers/**"
+    - "!**/__pycache__/**"
+    - "!*.pyc"
+
+functions:
+  - ${file(./sls/functions/auth.yml)}
+  - ${file(./sls/functions/content.yml)}
+  - ${file(./sls/functions/schedule.yml)}
+  - ${file(./sls/functions/workspace.yml)}
+  - ${file(./sls/functions/onboarding.yml)}
+  - ${file(./sls/functions/user.yml)}
+  - ${file(./sls/functions/social.yml)}
+  - ${file(./sls/functions/approval.yml)}
+  - ${file(./sls/functions/organization.yml)}
+  - ${file(./sls/functions/billing.yml)}
+  - ${file(./sls/functions/idea.yml)}
+  - ${file(./sls/functions/media.yml)}
+  - ${file(./sls/functions/editorial.yml)}
+  - ${file(./sls/functions/insights.yml)}
+  - ${file(./sls/functions/external_posts_sync.yml)}
+
+resources:
+  Resources:
+    HttpApiStage:
+      Properties:
+        DefaultRouteSettings:
+          ThrottlingBurstLimit: 50
+          ThrottlingRateLimit: 100
+    UserPool: ${file(./sls/resources/UserPool.yml):UserPool}
+    UserPoolDomain: ${file(./sls/resources/UserPool.yml):UserPoolDomain}
+    GoogleIdentityProvider: ${file(./sls/resources/UserPool.yml):GoogleIdentityProvider}
+    UserPoolClient: ${file(./sls/resources/UserPool.yml):UserPoolClient}
+    MainTable: ${file(./sls/resources/MainTable.yml):MainTable}
+    LogoBucket: ${file(./sls/resources/LogoBucket.yml):LogoBucket}
+    LogoBucketPolicy: ${file(./sls/resources/LogoBucket.yml):LogoBucketPolicy}
+    ImagesBucket: ${file(./sls/resources/ImagesBucket.yml):ImagesBucket}
+    ImagesBucketPolicy: ${file(./sls/resources/ImagesBucket.yml):ImagesBucketPolicy}
+    IdeaReferencesBucket: ${file(./sls/resources/IdeaReferencesBucket.yml):IdeaReferencesBucket}
+    BaseNoDbLambdaLayer: ${file(./sls/resources/BaseNoDbLayer.yml):BaseNoDbLambdaLayer}
+    BaseDbLambdaLayer: ${file(./sls/resources/BaseDbLayer.yml):BaseDbLambdaLayer}
+    ImageLambdaLayer: ${file(./sls/resources/ImageLayer.yml):ImageLambdaLayer}
+    AiLambdaLayer: ${file(./sls/resources/AiLayer.yml):AiLambdaLayer}
+    PaymentsLambdaLayer: ${file(./sls/resources/PaymentsLayer.yml):PaymentsLambdaLayer}
+    IntegrationsLambdaLayer: ${file(./sls/resources/IntegrationsLayer.yml):IntegrationsLambdaLayer}
+    SchedulerTargetRole: ${file(./sls/resources/SchedulerTargetRole.yml):SchedulerTargetRole}
+    WorkerDlq: ${file(./sls/resources/DeadLetterQueue.yml):WorkerDlq}
+    WorkerDlqAlarm: ${file(./sls/resources/DeadLetterQueue.yml):WorkerDlqAlarm}
+
+  Outputs:
+    UserPoolId:
+      Value:
+        Ref: UserPool
+      Export:
+        Name: ${self:service}-${self:provider.stage}-UserPoolId
+    UserPoolClientId:
+      Value:
+        Ref: UserPoolClient
+      Export:
+        Name: ${self:service}-${self:provider.stage}-UserPoolClientId
+    MainTableName:
+      Value:
+        Ref: MainTable
+      Export:
+        Name: ${self:service}-${self:provider.stage}-MainTableName
+    LogoBucketName:
+      Value:
+        Ref: LogoBucket
+      Export:
+        Name: ${self:service}-${self:provider.stage}-LogoBucketName
+    HttpApiUrl:
+      Value:
+        Fn::Join:
+          - ""
+          - - "https://"
+            - Ref: HttpApi
+            - ".execute-api."
+            - Ref: "AWS::Region"
+      Export:
+        Name: ${self:service}-${self:provider.stage}-HttpApiUrl
+    ImagesBucketName:
+      Value:
+        Ref: ImagesBucket
+      Export:
+        Name: ${self:service}-${self:provider.stage}-ImagesBucketName
+    IdeaReferencesBucketName:
+      Value:
+        Ref: IdeaReferencesBucket
+      Export:
+        Name: ${self:service}-${self:provider.stage}-IdeaReferencesBucketName

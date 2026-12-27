@@ -1,0 +1,48 @@
+WebOriginAccessControl:
+  Type: AWS::CloudFront::OriginAccessControl
+  Properties:
+    OriginAccessControlConfig:
+      Name: auropost-web-${self:provider.stage}-oac
+      OriginAccessControlOriginType: s3
+      SigningBehavior: always
+      SigningProtocol: sigv4
+
+WebDistribution:
+  Type: AWS::CloudFront::Distribution
+  Properties:
+    DistributionConfig:
+      Enabled: true
+      Comment: auropost-web-${self:provider.stage}
+      DefaultRootObject: index.html
+      HttpVersion: http2
+      PriceClass: PriceClass_100
+      Aliases:
+        - ${self:custom.webDomain}
+      ViewerCertificate:
+        AcmCertificateArn: ${self:custom.webAcmCertArn}
+        SslSupportMethod: sni-only
+        MinimumProtocolVersion: TLSv1.2_2021
+      Origins:
+        - Id: S3Origin
+          DomainName:
+            Fn::GetAtt: [WebBucket, RegionalDomainName]
+          OriginAccessControlId:
+            Ref: WebOriginAccessControl
+          S3OriginConfig:
+            OriginAccessIdentity: ''
+      DefaultCacheBehavior:
+        TargetOriginId: S3Origin
+        ViewerProtocolPolicy: redirect-to-https
+        CachePolicyId: 658327ea-f89d-4fab-a63d-7e88639e58f6
+        AllowedMethods: [GET, HEAD, OPTIONS]
+        CachedMethods: [GET, HEAD]
+        Compress: true
+      CustomErrorResponses:
+        - ErrorCode: 403
+          ResponseCode: 200
+          ResponsePagePath: /index.html
+          ErrorCachingMinTTL: 0
+        - ErrorCode: 404
+          ResponseCode: 200
+          ResponsePagePath: /index.html
+          ErrorCachingMinTTL: 0

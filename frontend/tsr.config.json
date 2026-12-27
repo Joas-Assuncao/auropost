@@ -1,0 +1,5 @@
+{
+  "routesDirectory": "./src/app/routes",
+  "generatedRouteTree": "./src/app/routes/route-tree.gen.ts",
+  "routeFileIgnorePattern": "route-tree.gen.ts"
+}

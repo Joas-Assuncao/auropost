@@ -1,0 +1,59 @@
+approvalApi:
+  handler: src/main/functions/approval/api.handler
+  description: Approval + external links — approvers, history, magic links (nova arquitetura, zero FastAPI)
+  timeout: 30
+  memorySize: 512
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref IntegrationsLambdaLayer
+  package:
+    patterns:
+      - "src/**"
+      - "shared/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+  environment:
+    APPROVAL_REMINDER_WORKER_ARN:
+      Fn::GetAtt: [ApprovalReminderWorkerLambdaFunction, Arn]
+    CONTENT_PUBLISH_INSTAGRAM_WORKER_ARN:
+      Fn::GetAtt: [ContentPublishInstagramWorkerLambdaFunction, Arn]
+    CONTENT_PUBLISH_LINKEDIN_WORKER_ARN:
+      Fn::GetAtt: [ContentPublishLinkedinWorkerLambdaFunction, Arn]
+  events:
+    - httpApi:
+        method: POST
+        path: /schedules/{schedule_id}/approvers
+    - httpApi:
+        method: GET
+        path: /schedules/{schedule_id}/approvers
+    - httpApi:
+        method: GET
+        path: /schedules/{schedule_id}/events
+    - httpApi:
+        method: POST
+        path: /schedules/{schedule_id}/external-links
+    - httpApi:
+        method: DELETE
+        path: /schedules/{schedule_id}/external-links/{link_id}
+    - httpApi:
+        method: GET
+        path: /external/approval/{token}
+    - httpApi:
+        method: POST
+        path: /external/approval/{token}/decide
+
+approvalReminderWorker:
+  handler: src/main/functions/approval/reminder_worker.handler
+  description: Async worker — sends 24h/48h reminder emails for pending approvals
+  onError: !GetAtt WorkerDlq.Arn
+  timeout: 60
+  memorySize: 256
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref IntegrationsLambdaLayer
+  package:
+    patterns:
+      - "shared/**"
+      - "src/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"

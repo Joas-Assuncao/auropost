@@ -1,0 +1,65 @@
+{
+  "welcome": "Bem-vindo de volta,",
+  "onboardingPending": {
+    "title": "Seu onboarding ainda não foi concluído",
+    "description": "Finalize a configuração da sua marca para liberar todos os recursos.",
+    "cta": "Finalizar onboarding do workspace"
+  },
+  "reconnectRequired": {
+    "title": "Reconecte uma conta para continuarmos medindo resultados",
+    "description": "Uma conta conectada precisa ser reautorizada para habilitarmos a coleta de métricas dos seus posts.",
+    "cta": "Ver canais conectados"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "workspaces": "Workspaces",
+    "contents": "Conteúdos",
+    "ideasBank": "Ideas Bank",
+    "calendar": "Calendário",
+    "content": "Conteúdo",
+    "team": "Time",
+    "billing": "Cobrança",
+    "settings": "Configurações",
+    "planning": "Planejamento",
+    "schedules": "Agendamentos",
+    "channels": "Canais",
+    "performance": "Performance",
+    "comingSoon": "Em breve",
+    "comingSoonBadge": "Em breve"
+  },
+  "topBar": {
+    "searchPlaceholder": "Buscar conteúdo, analytics ou time...",
+    "notifications": "Notificações",
+    "openTour": "Abrir tour guiado",
+    "premiumPlan": "Plano Premium"
+  },
+  "packageCard": {
+    "title": "Meu Pacote",
+    "used": "Usado",
+    "posts": "posts",
+    "resetIn": "Próximo reset em {{days}} dias"
+  },
+  "recentDrafts": {
+    "title": "Últimos Rascunhos",
+    "viewAll": "VER TUDO",
+    "empty": "Nenhum rascunho por aqui ainda.",
+    "openDraft": "Abrir rascunho {{title}}"
+  },
+  "nextPost": {
+    "title": "Próximo Post Agendado",
+    "empty": "Nenhum post agendado por enquanto.",
+    "openSchedule": "Ver agendamento"
+  },
+  "pendingApprovals": {
+    "title": "Aguardando Aprovação",
+    "empty": "Nenhum agendamento aguardando aprovação.",
+    "awaiting": "Pendente"
+  },
+  "planReady": {
+    "title": "Planejamento",
+    "empty": "Nenhum planejamento pronto para aprovação.",
+    "untitled": "Planejamento sem título",
+    "itemCount": "{{count}} conteúdos planejados",
+    "ready": "Pronto para aprovação"
+  }
+}

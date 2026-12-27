@@ -1,0 +1,36 @@
+organizationApi:
+  handler: src/main/functions/organization/api.handler
+  description: Organization — get, members, invites (nova arquitetura, zero FastAPI)
+  timeout: 30
+  memorySize: 512
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref IntegrationsLambdaLayer
+  package:
+    patterns:
+      - "src/**"
+      - "shared/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+  events:
+    - httpApi:
+        method: GET
+        path: /organizations/me
+    - httpApi:
+        method: GET
+        path: /organizations/{org_id}/members
+    - httpApi:
+        method: POST
+        path: /organizations/{org_id}/invites
+    - httpApi:
+        method: GET
+        path: /organizations/{org_id}/invites
+    - httpApi:
+        method: DELETE
+        path: /organizations/{org_id}/invites/{invite_id}
+    - httpApi:
+        method: GET
+        path: /invites/{token}
+    - httpApi:
+        method: POST
+        path: /invites/{token}/accept

@@ -1,0 +1,65 @@
+{
+  "nav": "Planificación",
+  "title": "Planificación Editorial",
+  "subtitle": "Conceptos generados por IA para tu ciclo. Aprueba para generar las imágenes.",
+  "status": {
+    "pending": "Pendiente",
+    "generating": "Generando...",
+    "ready": "Listo",
+    "failed": "Fallido"
+  },
+  "item": {
+    "planned_for": "Previsto para",
+    "commemorative": "Fecha conmemorativa",
+    "concept": "Concepto",
+    "caption": "Leyenda",
+    "briefing": "Briefing creativo",
+    "approve": "Aprobar y generar imagen",
+    "reject": "Rechazar y revisar",
+    "approved": "Aprobado",
+    "generating_image": "Generando imagen...",
+    "image_ready": "Imagen lista"
+  },
+  "reject_modal": {
+    "title": "¿Qué no funcionó?",
+    "description": "Selecciona qué necesita revisión y opcionalmente añade una instrucción.",
+    "parts": {
+      "concept": "Concepto creativo",
+      "caption": "Leyenda",
+      "briefing": "Briefing de imagen"
+    },
+    "note_placeholder": "Dinos qué prefieres (opcional)...",
+    "confirm": "Revisar seleccionados",
+    "cancel": "Cancelar"
+  },
+  "replan_banner": {
+    "description": "¿Ya rehiciste el briefing varias veces? Envía tu feedback y rehacemos los posts pendientes desde cero.",
+    "action": "Rehacer planificación con feedback"
+  },
+  "replan_modal": {
+    "title": "Rehacer publicaciones pendientes",
+    "description": "Cuéntanos qué esperas de la planificación. Solo rehacemos los posts que aún están pendientes — los aprobados se mantienen igual.",
+    "feedback_placeholder": "Ej.: quiero un tono más divertido y menos formal...",
+    "confirm": "Rehacer con este feedback",
+    "cancel": "Cancelar"
+  },
+  "toast": {
+    "plan_ready": "¡Tu planificación editorial está lista!",
+    "plan_ready_description": "Haz clic para revisar los conceptos.",
+    "approved": "¡Elemento aprobado! Generando imagen...",
+    "approved_description": "Cuando la imagen esté lista, la publicación entrará en la cola de Programaciones a la espera de tu aprobación final.",
+    "rejected": "Revisión solicitada con éxito.",
+    "replanned": "¡Planificación rehecha con éxito!",
+    "error": "Error al procesar la solicitud."
+  },
+  "empty": {
+    "title": "Sin planificación aún",
+    "description": "Tu planificación se generará automáticamente tras el onboarding.",
+    "expired_title": "Esta planificación ha expirado",
+    "expired_description": "El período de esta planificación ha finalizado y ya no está disponible para revisión."
+  },
+  "quota_exceeded": {
+    "title": "Cuota agotada",
+    "description": "Has alcanzado el límite de posts de tu plan. Actualiza para continuar."
+  }
+}

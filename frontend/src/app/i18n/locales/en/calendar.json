@@ -1,0 +1,16 @@
+{
+  "subtitle": "View your scheduled posts for the month",
+  "empty": "No posts scheduled for this month",
+  "today": "Today",
+  "prevMonth": "Previous month",
+  "nextMonth": "Next month",
+  "weekdays": {
+    "sun": "Sun",
+    "mon": "Mon",
+    "tue": "Tue",
+    "wed": "Wed",
+    "thu": "Thu",
+    "fri": "Fri",
+    "sat": "Sat"
+  }
+}

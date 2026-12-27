@@ -1,0 +1,82 @@
+{
+  "list": {
+    "title": "Agendamentos",
+    "backButton": "Voltar para o workspace",
+    "createNew": "Novo agendamento",
+    "loading": "Carregando agendamentos...",
+    "empty": "Nenhum agendamento criado para este workspace ainda."
+  },
+  "create": {
+    "title": "Novo agendamento",
+    "subtitle": "Selecione um conteúdo elegível, plataforma e data/hora.",
+    "submit": "Criar agendamento",
+    "submitting": "Criando...",
+    "cancel": "Cancelar",
+    "noEligibleContent": "Nenhum conteúdo elegível disponível. Gere ou aprove conteúdo antes de agendar.",
+    "fields": {
+      "content": "Conteúdo",
+      "contentPlaceholder": "Selecione um conteúdo",
+      "platform": "Plataforma",
+      "scheduledAt": "Data e hora"
+    },
+    "errors": {
+      "contentRequired": "Selecione um conteúdo",
+      "platformRequired": "Selecione uma plataforma",
+      "dateRequired": "Selecione data e hora",
+      "dateInvalid": "Data inválida"
+    },
+    "imagePreview": {
+      "title": "Pré-visualização da imagem",
+      "alt": "Pré-visualização da imagem do post",
+      "adjustCrop": "Ajustar enquadramento",
+      "method": {
+        "smartcrop": "smartcrop",
+        "outpaint": "outpaint",
+        "manual": "manual"
+      }
+    },
+    "cropModal": {
+      "title": "Ajustar enquadramento",
+      "zoom": "Zoom",
+      "save": "Aplicar",
+      "cancel": "Cancelar"
+    }
+  },
+  "edit": {
+    "title": "Editar agendamento",
+    "submit": "Salvar alterações",
+    "submitting": "Salvando..."
+  },
+  "details": {
+    "backButton": "Voltar para a lista",
+    "loading": "Carregando agendamento...",
+    "scheduling": "Agendamento",
+    "scheduledAt": "Data agendada",
+    "publishedAt": "Publicado em",
+    "preview": "Pré-visualização",
+    "caption": "Caption",
+    "approve": "Aprovar",
+    "reject": "Rejeitar",
+    "edit": "Editar",
+    "cancel": "Cancelar agendamento",
+    "reactivate": "Reagendar"
+  },
+  "status": {
+    "pending_approval": "Aguardando aprovação",
+    "scheduled": "Agendado",
+    "publishing": "Publicando",
+    "published": "Publicado",
+    "failed": "Falhou",
+    "canceled": "Cancelado"
+  },
+  "platforms": {
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
+    "twitter": "X / Twitter",
+    "tiktok": "TikTok"
+  },
+  "errors": {
+    "generic": "Algo deu errado. Tente novamente."
+  }
+}

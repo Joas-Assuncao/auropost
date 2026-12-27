@@ -1,0 +1,122 @@
+onboardingApi:
+  handler: src/main/functions/onboarding/api.handler
+  description: Onboarding flow — status, steps 1-5, logo-upload-url, social connect/callback
+  timeout: 29
+  memorySize: 512
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref AiLambdaLayer
+    - !Ref PaymentsLambdaLayer
+  package:
+    patterns:
+      - "shared/**"
+      - "src/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+  environment:
+    LOGO_DESCRIBE_WORKER_ARN:
+      Fn::GetAtt: [LogoDescribeWorkerLambdaFunction, Arn]
+    ANCHOR_IMAGE_WORKER_ARN:
+      Fn::GetAtt: [AnchorImageWorkerLambdaFunction, Arn]
+    ANALYSIS_WORKER_ARN:
+      Fn::GetAtt: [AnalysisWorkerLambdaFunction, Arn]
+  events:
+    - httpApi:
+        method: GET
+        path: /onboarding/status
+    - httpApi:
+        method: PUT
+        path: /onboarding/step/1
+    - httpApi:
+        method: POST
+        path: /media/logo-upload-url
+    - httpApi:
+        method: GET
+        path: /onboarding/step/2
+    - httpApi:
+        method: PUT
+        path: /onboarding/step/2
+    - httpApi:
+        method: GET
+        path: /onboarding/step/3/personas
+    - httpApi:
+        method: POST
+        path: /onboarding/step/3/personas
+    - httpApi:
+        method: PUT
+        path: /onboarding/step/3/personas/{persona_id}
+    - httpApi:
+        method: DELETE
+        path: /onboarding/step/3/personas/{persona_id}
+    - httpApi:
+        method: PUT
+        path: /onboarding/step/3
+    - httpApi:
+        method: GET
+        path: /onboarding/step/4/channels
+    - httpApi:
+        method: DELETE
+        path: /onboarding/step/4/channels/{platform}
+    - httpApi:
+        method: PUT
+        path: /onboarding/step/4
+    - httpApi:
+        method: GET
+        path: /social/{platform}/connect
+    - httpApi:
+        method: GET
+        path: /social/{platform}/callback
+    - httpApi:
+        method: POST
+        path: /onboarding/step/5/generate
+    - httpApi:
+        method: GET
+        path: /onboarding/step/5/status
+    - httpApi:
+        method: GET
+        path: /onboarding/step/5/content
+    - httpApi:
+        method: PUT
+        path: /onboarding/step/5/content/{content_id}/approve
+    - httpApi:
+        method: POST
+        path: /onboarding/step/5/content/{content_id}/regenerate
+    - httpApi:
+        method: PUT
+        path: /onboarding/step/5/complete
+
+logoDescribeWorker:
+  handler: src/main/functions/onboarding/logo_describe_worker.handler
+  description: Async worker — calls GPT-4o vision to describe brand logo and persists result
+  onError: !GetAtt WorkerDlq.Arn
+  memorySize: 1024
+  timeout: 120
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref AiLambdaLayer
+  package:
+    patterns:
+      - "shared/**"
+      - "src/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+
+analysisWorker:
+  handler: src/main/functions/onboarding/analysis_worker.handler
+  description: Async worker — runs AI brand analysis (voice tones, visual style, positioning, site scraping) and persists result
+  onError: !GetAtt WorkerDlq.Arn
+  memorySize: 1024
+  timeout: 120
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref AiLambdaLayer
+    - !Ref ImageLambdaLayer
+  package:
+    patterns:
+      - "shared/**"
+      - "src/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+  environment:
+    LOGO_DESCRIBE_WORKER_ARN:
+      Fn::GetAtt: [LogoDescribeWorkerLambdaFunction, Arn]

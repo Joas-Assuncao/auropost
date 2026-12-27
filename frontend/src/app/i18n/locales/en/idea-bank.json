@@ -1,0 +1,135 @@
+{
+  "page": {
+    "title": "Idea Bank",
+    "subtitle": "Manage and organize your content ideas",
+    "newIdea": "New Idea",
+    "empty": "No ideas yet. Create your first idea!",
+    "emptyFiltered": "No ideas match the selected filters.",
+    "loadMore": "Load more",
+    "loadingMore": "Loading...",
+    "results": "{{count}} idea(s)"
+  },
+  "status": {
+    "suggested": "Suggested",
+    "approved": "Approved",
+    "in_calendar": "In Calendar",
+    "rejected": "Rejected",
+    "archived": "Archived"
+  },
+  "priority": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "urgent": "Urgent"
+  },
+  "channel": {
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
+    "twitter": "Twitter",
+    "tiktok": "TikTok"
+  },
+  "actions": {
+    "approve": "Approve",
+    "reject": "Reject",
+    "restore": "Restore",
+    "archive": "Archive",
+    "edit": "Edit",
+    "delete": "Delete",
+    "create": "Create Idea",
+    "update": "Update Idea",
+    "cancel": "Cancel",
+    "save": "Save",
+    "saving": "Saving...",
+    "creating": "Creating..."
+  },
+  "form": {
+    "title": {
+      "label": "Title",
+      "placeholder": "e.g. Summer campaign announcement"
+    },
+    "description": {
+      "label": "Description",
+      "placeholder": "Describe the idea, context, objectives..."
+    },
+    "priority": {
+      "label": "Priority",
+      "placeholder": "Select priority"
+    },
+    "channels": {
+      "label": "Suggested channels"
+    },
+    "referenceUrl": {
+      "label": "Reference URL",
+      "placeholder": "https://..."
+    },
+    "files": {
+      "label": "Reference files",
+      "hint": "Up to 5 files (PNG, JPG, PDF — max 10 MB each)",
+      "dropHere": "Drag & drop files here, or click to browse",
+      "dropActive": "Release to upload",
+      "uploading": "Uploading...",
+      "uploaded": "Uploaded",
+      "remove": "Remove file",
+      "limitReached": "Maximum 5 files reached",
+      "typeError": "Only PNG, JPG and PDF files are allowed",
+      "sizeError": "File exceeds the 10 MB limit"
+    },
+    "createTitle": "New Idea",
+    "editTitle": "Edit Idea"
+  },
+  "filters": {
+    "status": "Filter by status",
+    "priority": "Filter by priority",
+    "channel": "Filter by channel",
+    "search": "Search ideas...",
+    "all": "All",
+    "clear": "Clear filters"
+  },
+  "card": {
+    "noChannels": "No channels defined",
+    "noDescription": "No description",
+    "filesCount": "{{count}} file(s)",
+    "deleteConfirmTitle": "Delete idea",
+    "deleteConfirmDescription": "Are you sure you want to delete \"{{title}}\"? This action cannot be undone.",
+    "deleteConfirmButton": "Delete",
+    "deleteCancelButton": "Cancel"
+  },
+  "selector": {
+    "title": "Select an idea from Idea Bank",
+    "subtitle": "Choose an approved idea to use as template for content generation",
+    "searchPlaceholder": "Search approved ideas...",
+    "empty": "No approved ideas found.",
+    "emptyAction": "Go to Idea Bank",
+    "emptyHint": "Approve some ideas first to use them here.",
+    "channelFilter": "Filter by channel",
+    "select": "Use this idea",
+    "templateIndicator": "Template: {{title}}",
+    "clearTemplate": "Clear template",
+    "fetchIdeas": "Browse Idea Bank"
+  },
+  "errors": {
+    "titleRequired": "Title is required",
+    "titleMaxLength": "Title cannot exceed 255 characters",
+    "descriptionRequired": "Description is required",
+    "priorityRequired": "Priority is required",
+    "invalidUrl": "Must be a valid URL",
+    "statusTransition": "This status transition is not allowed",
+    "generic": "Something went wrong. Please try again.",
+    "loadFailed": "Failed to load ideas",
+    "createFailed": "Failed to create idea",
+    "updateFailed": "Failed to update idea",
+    "deleteFailed": "Failed to delete idea"
+  },
+  "toast": {
+    "createdTitle": "Idea created!",
+    "createdDescription": "Your idea has been saved.",
+    "updatedTitle": "Idea updated!",
+    "deletedTitle": "Idea deleted.",
+    "statusChangedTitle": "Status updated!",
+    "approvedDescription": "Idea approved.",
+    "rejectedDescription": "Idea rejected.",
+    "restoredDescription": "Idea restored to Suggested.",
+    "archivedDescription": "Idea archived."
+  }
+}

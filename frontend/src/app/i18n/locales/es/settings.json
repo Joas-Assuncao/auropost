@@ -1,0 +1,46 @@
+{
+  "title": "Configuración",
+  "organization": {
+    "title": "Organización",
+    "name": "Nombre"
+  },
+  "members": {
+    "title": "Miembros",
+    "loading": "Cargando miembros...",
+    "empty": "No se encontraron miembros.",
+    "columns": {
+      "name": "Nombre",
+      "email": "Correo",
+      "role": "Rol",
+      "joinedAt": "Se unió"
+    }
+  },
+  "invites": {
+    "title": "Invitaciones Pendientes",
+    "loading": "Cargando invitaciones...",
+    "empty": "No hay invitaciones pendientes.",
+    "columns": {
+      "email": "Correo",
+      "role": "Rol",
+      "expiresAt": "Expira"
+    },
+    "revoke": "Revocar",
+    "revoking": "Revocando...",
+    "revokeSuccess": "Invitación revocada con éxito.",
+    "revokeError": "Error al revocar la invitación. Inténtalo de nuevo."
+  },
+  "inviteForm": {
+    "title": "Invitar a alguien",
+    "emailLabel": "Dirección de correo",
+    "emailPlaceholder": "colega@ejemplo.com",
+    "submit": "Enviar invitación",
+    "submitting": "Enviando...",
+    "success": "¡Invitación enviada con éxito!",
+    "errors": {
+      "invalidEmail": "Por favor, introduce un correo válido.",
+      "generic": "Error al enviar la invitación. Inténtalo de nuevo.",
+      "alreadyMember": "Este usuario ya es miembro de la organización.",
+      "alreadyInvited": "Este correo ya tiene una invitación pendiente."
+    }
+  }
+}

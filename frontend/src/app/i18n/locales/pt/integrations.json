@@ -1,0 +1,36 @@
+{
+  "title": "Canais conectados",
+  "subtitle": "Conecte cada rede social para que o Auropost possa publicar em seu nome. Você pode desconectar quando quiser.",
+  "backButton": "Voltar para o workspace",
+  "loading": "Carregando canais conectados...",
+  "notConnected": "Não conectado",
+  "connectedAs": "Conectado como {{username}}",
+  "actions": {
+    "connect": "Conectar",
+    "connecting": "Redirecionando...",
+    "disconnect": "Desconectar",
+    "reconnect": "Reconectar"
+  },
+  "reconnect": {
+    "badge": "Reconexão necessária",
+    "reason": "Reconecte para habilitarmos a coleta de métricas deste canal."
+  },
+  "platforms": {
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
+    "twitter": "X (Twitter)",
+    "tiktok": "TikTok"
+  },
+  "toasts": {
+    "connected": "{{platform}} conectado com sucesso.",
+    "disconnected": "{{platform}} desconectado."
+  },
+  "errors": {
+    "startFailed": "Não foi possível iniciar o fluxo OAuth. Tente novamente.",
+    "disconnectFailed": "Não foi possível desconectar. Tente novamente."
+  },
+  "banners": {
+    "planningRequired": "Conecte o Instagram ou LinkedIn para gerarmos seu planejamento editorial."
+  }
+}

@@ -1,0 +1,41 @@
+anchorImage:
+  handler: src/main/functions/media/api.handler
+  description: POST /media/anchor-upload-url, POST /media/anchor-confirm, DELETE /media/anchor
+  timeout: 29
+  layers:
+    - !Ref BaseDbLambdaLayer
+  environment:
+    ANCHOR_IMAGE_WORKER_ARN:
+      Fn::GetAtt: [AnchorImageWorkerLambdaFunction, Arn]
+  package:
+    patterns:
+      - 'shared/**'
+      - 'src/**'
+      - '!**/__pycache__/**'
+      - '!**/*.pyc'
+  events:
+    - httpApi:
+        method: POST
+        path: /media/anchor-upload-url
+    - httpApi:
+        method: POST
+        path: /media/anchor-confirm
+    - httpApi:
+        method: DELETE
+        path: /media/anchor
+
+anchorImageWorker:
+  handler: src/main/functions/media/anchor_worker.handler
+  description: Async worker — describes anchor image via AI and updates OnboardingProfile
+  onError: !GetAtt WorkerDlq.Arn
+  memorySize: 256
+  timeout: 300
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref AiLambdaLayer
+  package:
+    patterns:
+      - 'shared/**'
+      - 'src/**'
+      - '!**/__pycache__/**'
+      - '!**/*.pyc'

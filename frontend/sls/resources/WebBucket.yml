@@ -1,0 +1,36 @@
+WebBucket:
+  Type: AWS::S3::Bucket
+  DeletionPolicy: ${self:custom.cfnDeletionPolicy.${self:provider.stage}, 'Delete'}
+  Properties:
+    BucketName: auropost-web-${self:provider.stage}-${aws:accountId}
+    PublicAccessBlockConfiguration:
+      BlockPublicAcls: true
+      IgnorePublicAcls: true
+      BlockPublicPolicy: true
+      RestrictPublicBuckets: true
+
+WebBucketPolicy:
+  Type: AWS::S3::BucketPolicy
+  Properties:
+    Bucket: !Ref WebBucket
+    PolicyDocument:
+      Statement:
+        - Sid: AllowCloudFrontOAC
+          Effect: Allow
+          Principal:
+            Service: cloudfront.amazonaws.com
+          Action: s3:GetObject
+          Resource:
+            Fn::Join:
+              - ''
+              - - Fn::GetAtt: [WebBucket, Arn]
+                - '/*'
+          Condition:
+            StringEquals:
+              AWS:SourceArn:
+                Fn::Join:
+                  - ''
+                  - - 'arn:aws:cloudfront::'
+                    - Ref: AWS::AccountId
+                    - ':distribution/'
+                    - Ref: WebDistribution

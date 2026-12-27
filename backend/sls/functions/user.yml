@@ -1,0 +1,20 @@
+userApi:
+  handler: src/main/functions/user/api.handler
+  description: User GDPR — data-export, data-delete (nova arquitetura, zero FastAPI)
+  timeout: 29
+  memorySize: 512
+  layers:
+    - !Ref BaseDbLambdaLayer
+  package:
+    patterns:
+      - 'src/**'
+      - 'shared/**'
+      - '!**/__pycache__/**'
+      - '!**/*.pyc'
+  events:
+    - httpApi:
+        method: GET
+        path: /user/data-export
+    - httpApi:
+        method: DELETE
+        path: /user/data

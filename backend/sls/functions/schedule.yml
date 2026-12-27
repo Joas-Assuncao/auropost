@@ -1,0 +1,47 @@
+scheduleApi:
+  handler: src/main/functions/schedule/api.handler
+  description: Schedule CRUD + calendar — create, list, get, update, approve, reject, delete, reactivate (nova arquitetura, zero FastAPI)
+  timeout: 30
+  memorySize: 512
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref IntegrationsLambdaLayer
+  package:
+    patterns:
+      - "src/**"
+      - "shared/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+  environment:
+    CONTENT_PUBLISH_INSTAGRAM_WORKER_ARN:
+      Fn::GetAtt: [ContentPublishInstagramWorkerLambdaFunction, Arn]
+    CONTENT_PUBLISH_LINKEDIN_WORKER_ARN:
+      Fn::GetAtt: [ContentPublishLinkedinWorkerLambdaFunction, Arn]
+  events:
+    - httpApi:
+        method: GET
+        path: /workspaces/{workspace_id}/calendar
+    - httpApi:
+        method: POST
+        path: /workspaces/{workspace_id}/schedules
+    - httpApi:
+        method: GET
+        path: /workspaces/{workspace_id}/schedules
+    - httpApi:
+        method: GET
+        path: /schedules/{schedule_id}
+    - httpApi:
+        method: PATCH
+        path: /schedules/{schedule_id}
+    - httpApi:
+        method: POST
+        path: /schedules/{schedule_id}/approve
+    - httpApi:
+        method: POST
+        path: /schedules/{schedule_id}/reject
+    - httpApi:
+        method: DELETE
+        path: /schedules/{schedule_id}
+    - httpApi:
+        method: POST
+        path: /schedules/{schedule_id}/reactivate

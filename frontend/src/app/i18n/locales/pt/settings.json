@@ -1,0 +1,46 @@
+{
+  "title": "Configurações",
+  "organization": {
+    "title": "Organização",
+    "name": "Nome"
+  },
+  "members": {
+    "title": "Membros",
+    "loading": "Carregando membros...",
+    "empty": "Nenhum membro encontrado.",
+    "columns": {
+      "name": "Nome",
+      "email": "E-mail",
+      "role": "Função",
+      "joinedAt": "Entrou em"
+    }
+  },
+  "invites": {
+    "title": "Convites Pendentes",
+    "loading": "Carregando convites...",
+    "empty": "Nenhum convite pendente.",
+    "columns": {
+      "email": "E-mail",
+      "role": "Função",
+      "expiresAt": "Expira em"
+    },
+    "revoke": "Revogar",
+    "revoking": "Revogando...",
+    "revokeSuccess": "Convite revogado com sucesso.",
+    "revokeError": "Falha ao revogar convite. Tente novamente."
+  },
+  "inviteForm": {
+    "title": "Convidar Pessoa",
+    "emailLabel": "Endereço de e-mail",
+    "emailPlaceholder": "colega@exemplo.com",
+    "submit": "Enviar convite",
+    "submitting": "Enviando...",
+    "success": "Convite enviado com sucesso!",
+    "errors": {
+      "invalidEmail": "Por favor, insira um e-mail válido.",
+      "generic": "Falha ao enviar convite. Tente novamente.",
+      "alreadyMember": "Este usuário já é membro da organização.",
+      "alreadyInvited": "Este e-mail já possui um convite pendente."
+    }
+  }
+}

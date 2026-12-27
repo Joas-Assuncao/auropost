@@ -1,0 +1,71 @@
+{
+  "plans": {
+    "title": "Elige tu plan",
+    "subtitle": "14 días gratis, cancela cuando quieras",
+    "periodMonthly": "Mensual",
+    "periodYearly": "Anual",
+    "yearlyDiscount": "Ahorra 17%",
+    "recommended": "Recomendado",
+    "yourPlan": "Tu plan",
+    "currentPlan": "Plan actual",
+    "startTrial": "Comenzar prueba gratis",
+    "switchToThisPlan": "Cambiar a este plan",
+    "perMonth": "/mes",
+    "perYear": "/año",
+    "limits": {
+      "postsPerMonth": "{{count}} publicación por mes",
+      "postsPerMonth_other": "{{count}} publicaciones por mes",
+      "emailsPerMonth": "{{count}} email por mes",
+      "emailsPerMonth_other": "{{count}} emails por mes",
+      "blogArticlesPerMonth": "{{count}} artículos de blog por mes",
+      "maxWorkspaces": "{{count}} workspace",
+      "maxWorkspaces_other": "{{count}} workspaces",
+      "maxTeamMembers": "{{count}} miembro del equipo",
+      "maxTeamMembers_other": "{{count}} miembros del equipo",
+      "competitors": "{{count}} competidor monitoreado",
+      "competitors_other": "{{count}} competidores monitoreados"
+    }
+  },
+  "current": {
+    "title": "Mi suscripción",
+    "planLabel": "Plan",
+    "statusLabel": "Estado",
+    "nextBillingLabel": "Próximo cobro",
+    "trialEndLabel": "Prueba termina en",
+    "trialDaysLeft": "{{days}} días",
+    "status": {
+      "trialing": "En prueba",
+      "active": "Activa",
+      "past_due": "Pago pendiente",
+      "canceled": "Cancelada",
+      "incomplete": "Incompleta"
+    },
+    "changePlan": "Cambiar plan",
+    "manageSubscription": "Gestionar suscripción",
+    "limitsTitle": "Límites de tu plan",
+    "cancelScheduled": "Tu suscripción durará hasta {{date}}, después de eso será cancelada.",
+    "reactivate": "Reactivar suscripción"
+  },
+  "toast": {
+    "success": "¡Suscripción activada!",
+    "successDescription": "Tu prueba de 14 días ha comenzado. ¡Bienvenido a Auropost!",
+    "canceled": "Pago cancelado",
+    "planChanged": "Plan cambiado con éxito"
+  },
+  "trialLimitModal": {
+    "title": "Usaste los 6 contenidos de tu prueba",
+    "description": "Para seguir generando contenido ahora, puedes finalizar tu prueba antes de tiempo y pasar al plan pago — el cobro ocurre de inmediato y el límite del plan aplica al instante.",
+    "confirm": "Finalizar prueba y continuar",
+    "cancel": "Ahora no",
+    "loading": "Procesando...",
+    "successToast": "¡Prueba finalizada! Tu plan pago ya está activo.",
+    "paymentFailedTitle": "No pudimos cobrar tu tarjeta",
+    "paymentFailedDescription": "Actualiza tu método de pago para continuar.",
+    "managePayment": "Gestionar pago"
+  },
+  "trialStartedModal": {
+    "title": "¡Tu prueba de 14 días ha comenzado!",
+    "description": "Tienes 6 contenidos gratis para probar Auropost, válidos hasta {{date}}. No se cobró ninguna tarjeta.",
+    "confirm": "Empezar a crear"
+  }
+}

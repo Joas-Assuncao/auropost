@@ -1,0 +1,69 @@
+{
+  "plans": {
+    "title": "Escolha seu plano",
+    "subtitle": "14 dias grátis, cancele quando quiser",
+    "periodMonthly": "Mensal",
+    "periodYearly": "Anual",
+    "yearlyDiscount": "Economize 17%",
+    "recommended": "Recomendado",
+    "yourPlan": "Seu plano",
+    "currentPlan": "Plano atual",
+    "startTrial": "Começar trial grátis",
+    "switchToThisPlan": "Trocar para este plano",
+    "perMonth": "/mês",
+    "perYear": "/ano",
+    "limits": {
+      "postsPerMonth": "{{count}} posts por mês",
+      "emailsPerMonth": "{{count}} emails por mês",
+      "blogArticlesPerMonth": "{{count}} artigos de blog por mês",
+      "maxWorkspaces": "{{count}} workspace",
+      "maxWorkspaces_other": "{{count}} workspaces",
+      "maxTeamMembers": "{{count}} membro na equipe",
+      "maxTeamMembers_other": "{{count}} membros na equipe",
+      "competitors": "{{count}} concorrente monitorado",
+      "competitors_other": "{{count}} concorrentes monitorados"
+    }
+  },
+  "current": {
+    "title": "Minha assinatura",
+    "planLabel": "Plano",
+    "statusLabel": "Status",
+    "nextBillingLabel": "Próxima cobrança",
+    "trialEndLabel": "Trial termina em",
+    "trialDaysLeft": "{{days}} dias",
+    "status": {
+      "trialing": "Em trial",
+      "active": "Ativa",
+      "past_due": "Pagamento pendente",
+      "canceled": "Cancelada",
+      "incomplete": "Incompleta"
+    },
+    "changePlan": "Trocar de plano",
+    "manageSubscription": "Gerenciar assinatura",
+    "limitsTitle": "Limites do seu plano",
+    "cancelScheduled": "Sua assinatura durará até {{date}}, após isso será encerrada.",
+    "reactivate": "Reativar assinatura"
+  },
+  "toast": {
+    "success": "Assinatura ativada!",
+    "successDescription": "Seu trial de 14 dias começou. Bem-vindo ao Auropost!",
+    "canceled": "Pagamento cancelado",
+    "planChanged": "Plano alterado com sucesso"
+  },
+  "trialLimitModal": {
+    "title": "Você usou os 6 conteúdos do seu trial",
+    "description": "Para continuar gerando conteúdo agora, você pode encerrar o trial antecipadamente e migrar para o plano pago — a cobrança acontece imediatamente e o limite do plano passa a valer na hora.",
+    "confirm": "Encerrar trial e continuar",
+    "cancel": "Agora não",
+    "loading": "Processando...",
+    "successToast": "Trial encerrado! Seu plano pago já está ativo.",
+    "paymentFailedTitle": "Não conseguimos cobrar seu cartão",
+    "paymentFailedDescription": "Atualize sua forma de pagamento para continuar.",
+    "managePayment": "Gerenciar pagamento"
+  },
+  "trialStartedModal": {
+    "title": "Seu trial de 14 dias começou!",
+    "description": "Você tem 6 conteúdos grátis para testar o Auropost, válidos até {{date}}. Nenhum cartão foi cobrado.",
+    "confirm": "Começar a criar"
+  }
+}

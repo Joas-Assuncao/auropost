@@ -1,0 +1,84 @@
+{
+  "approvers": {
+    "title": "Approvers",
+    "empty": "No approvers designated.",
+    "add": "Add approver",
+    "addModal": {
+      "title": "Designate approvers",
+      "placeholder": "Select workspace members",
+      "submit": "Designate",
+      "submitting": "Designating...",
+      "cancel": "Cancel"
+    },
+    "noEligibleMembers": "No other eligible members to designate as approvers."
+  },
+  "history": {
+    "title": "Approval history",
+    "empty": "No events yet.",
+    "events": {
+      "requested": "Approval requested",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "link_created": "External link created",
+      "link_accessed": "External link accessed",
+      "link_expired": "External link expired"
+    },
+    "actors": {
+      "internal_user": "{{name}}",
+      "external_client": "{{name}} (external client)",
+      "system": "System"
+    }
+  },
+  "externalLink": {
+    "title": "External approval",
+    "generate": "Generate client link",
+    "modal": {
+      "title": "Generate external approval link",
+      "clientEmail": "Client email (optional)",
+      "clientEmailPlaceholder": "client@company.com",
+      "clientName": "Client name (optional)",
+      "clientNamePlaceholder": "Client name",
+      "expiry": "Link validity",
+      "days7": "7 days",
+      "days14": "14 days",
+      "days30": "30 days",
+      "submit": "Generate link",
+      "submitting": "Generating...",
+      "cancel": "Cancel"
+    },
+    "created": {
+      "title": "Link generated!",
+      "warning": "This link is shown only once. Copy and send it to the client.",
+      "copy": "Copy link",
+      "copied": "Copied!",
+      "close": "Close"
+    }
+  },
+  "portal": {
+    "loading": "Loading content...",
+    "invalid": "Invalid or not found link.",
+    "expired": "This link has expired.",
+    "used": "This link has already been used.",
+    "preview": "Content preview",
+    "platform": "Platform",
+    "scheduledAt": "Scheduled date",
+    "caption": "Caption",
+    "decide": {
+      "title": "Your review",
+      "name": "Your name",
+      "namePlaceholder": "Full name",
+      "email": "Your email",
+      "emailPlaceholder": "your@email.com",
+      "note": "Note (optional)",
+      "notePlaceholder": "Leave a comment...",
+      "approve": "Approve",
+      "reject": "Reject",
+      "submitting": "Submitting..."
+    },
+    "success": {
+      "approved": "Content approved successfully!",
+      "rejected": "Content rejected.",
+      "message": "Thank you for your review. The team has been notified."
+    }
+  }
+}

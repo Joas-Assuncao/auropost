@@ -1,0 +1,71 @@
+{
+  "plans": {
+    "title": "Choose your plan",
+    "subtitle": "14-day free trial, cancel anytime",
+    "periodMonthly": "Monthly",
+    "periodYearly": "Yearly",
+    "yearlyDiscount": "Save 17%",
+    "recommended": "Recommended",
+    "yourPlan": "Your plan",
+    "currentPlan": "Current plan",
+    "startTrial": "Start free trial",
+    "switchToThisPlan": "Switch to this plan",
+    "perMonth": "/mo",
+    "perYear": "/yr",
+    "limits": {
+      "postsPerMonth": "{{count}} post per month",
+      "postsPerMonth_other": "{{count}} posts per month",
+      "emailsPerMonth": "{{count}} email per month",
+      "emailsPerMonth_other": "{{count}} emails per month",
+      "blogArticlesPerMonth": "{{count}} blog articles per month",
+      "maxWorkspaces": "{{count}} workspace",
+      "maxWorkspaces_other": "{{count}} workspaces",
+      "maxTeamMembers": "{{count}} team member",
+      "maxTeamMembers_other": "{{count}} team members",
+      "competitors": "{{count}} competitor tracked",
+      "competitors_other": "{{count}} competitors tracked"
+    }
+  },
+  "current": {
+    "title": "My subscription",
+    "planLabel": "Plan",
+    "statusLabel": "Status",
+    "nextBillingLabel": "Next billing",
+    "trialEndLabel": "Trial ends in",
+    "trialDaysLeft": "{{days}} days",
+    "status": {
+      "trialing": "Trial",
+      "active": "Active",
+      "past_due": "Payment due",
+      "canceled": "Canceled",
+      "incomplete": "Incomplete"
+    },
+    "changePlan": "Change plan",
+    "manageSubscription": "Manage subscription",
+    "limitsTitle": "Your plan limits",
+    "cancelScheduled": "Your subscription will run until {{date}}, after which it will end.",
+    "reactivate": "Reactivate subscription"
+  },
+  "toast": {
+    "success": "Subscription activated!",
+    "successDescription": "Your 14-day trial has started. Welcome to Auropost!",
+    "canceled": "Payment canceled",
+    "planChanged": "Plan changed successfully"
+  },
+  "trialLimitModal": {
+    "title": "You've used your trial's 6 contents",
+    "description": "To keep generating content now, you can end your trial early and move to the paid plan — you'll be charged right away and the plan's quota applies immediately.",
+    "confirm": "End trial and continue",
+    "cancel": "Not now",
+    "loading": "Processing...",
+    "successToast": "Trial ended! Your paid plan is now active.",
+    "paymentFailedTitle": "We couldn't charge your card",
+    "paymentFailedDescription": "Update your payment method to continue.",
+    "managePayment": "Manage payment"
+  },
+  "trialStartedModal": {
+    "title": "Your 14-day trial has started!",
+    "description": "You have 6 free contents to try out Auropost, valid until {{date}}. No card was charged.",
+    "confirm": "Start creating"
+  }
+}

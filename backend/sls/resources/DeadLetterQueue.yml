@@ -1,0 +1,22 @@
+WorkerDlq:
+  Type: AWS::SQS::Queue
+  Properties:
+    QueueName: ${self:service}-${self:provider.stage}-worker-dlq
+    MessageRetentionPeriod: 1209600  # 14 days
+
+WorkerDlqAlarm:
+  Type: AWS::CloudWatch::Alarm
+  Properties:
+    AlarmName: ${self:service}-${self:provider.stage}-worker-dlq-not-empty
+    AlarmDescription: "One or more async Lambda workers failed — messages are in the DLQ."
+    Namespace: AWS/SQS
+    MetricName: ApproximateNumberOfMessagesVisible
+    Dimensions:
+      - Name: QueueName
+        Value: !GetAtt WorkerDlq.QueueName
+    Statistic: Sum
+    Period: 60
+    EvaluationPeriods: 1
+    Threshold: 0
+    ComparisonOperator: GreaterThanThreshold
+    TreatMissingData: notBreaching

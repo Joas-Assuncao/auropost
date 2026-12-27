@@ -1,0 +1,87 @@
+UserPool:
+  Type: AWS::Cognito::UserPool
+  Properties:
+    UserPoolName: ${self:service}-${self:provider.stage}-user-pool
+    UsernameAttributes:
+      - email
+    Policies:
+      PasswordPolicy:
+        MinimumLength: 8
+        RequireUppercase: true
+        RequireLowercase: true
+        RequireNumbers: true
+        RequireSymbols: false
+    Schema:
+      - Name: email
+        AttributeDataType: String
+        Required: true
+        Mutable: true
+      - Name: db_user_id
+        AttributeDataType: String
+        Required: false
+        Mutable: true
+    AccountRecoverySetting:
+      RecoveryMechanisms:
+        - Name: verified_email
+          Priority: 1
+    DeletionProtection: ${self:custom.deletionProtection.${self:provider.stage}, 'INACTIVE'}
+
+UserPoolDomain:
+  Type: AWS::Cognito::UserPoolDomain
+  Properties:
+    Domain: auropost-${self:provider.stage}
+    UserPoolId: !Ref UserPool
+
+GoogleIdentityProvider:
+  Type: AWS::Cognito::UserPoolIdentityProvider
+  DependsOn: UserPool
+  Properties:
+    UserPoolId: !Ref UserPool
+    ProviderName: Google
+    ProviderType: Google
+    ProviderDetails:
+      client_id: ${env:GOOGLE_CLIENT_ID}
+      client_secret: ${env:GOOGLE_CLIENT_SECRET}
+      authorize_scopes: openid email profile
+    AttributeMapping:
+      email: email
+      name: name
+
+UserPoolClient:
+  Type: AWS::Cognito::UserPoolClient
+  DependsOn: GoogleIdentityProvider
+  Properties:
+    ClientName: ${self:service}-${self:provider.stage}-client
+    UserPoolId: !Ref UserPool
+    GenerateSecret: true
+    ExplicitAuthFlows:
+      - ALLOW_ADMIN_USER_PASSWORD_AUTH
+      - ALLOW_REFRESH_TOKEN_AUTH
+    AccessTokenValidity: 12
+    IdTokenValidity: 12
+    RefreshTokenValidity: 30
+    TokenValidityUnits:
+      AccessToken: hours
+      IdToken: hours
+      RefreshToken: days
+    EnableTokenRevocation: true
+    PreventUserExistenceErrors: ENABLED
+    SupportedIdentityProviders:
+      - COGNITO
+      - Google
+    # CallbackURLs/LogoutURLs derivam das mesmas fontes de verdade de API_BASE_URL
+    # (sls/config/env.yml) e allowedOrigins (serverless.yml) — nunca hardcode aqui,
+    # sob risco de dessincronizar do domínio real da API/frontend por stage.
+    CallbackURLs:
+      - Fn::Join:
+          - ""
+          - - ${env:API_BASE_URL, self:custom.apiBaseUrl.${self:provider.stage}, self:custom.apiBaseUrlFallback}
+            - "/auth/google/callback"
+    LogoutURLs: ${self:custom.allowedOrigins.${self:provider.stage}}
+    AllowedOAuthFlows:
+      - code
+    AllowedOAuthScopes:
+      - openid
+      - email
+      - profile
+    AllowedOAuthFlowsUserPoolClient: true

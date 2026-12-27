@@ -1,0 +1,46 @@
+{
+  "title": "Settings",
+  "organization": {
+    "title": "Organization",
+    "name": "Name"
+  },
+  "members": {
+    "title": "Members",
+    "loading": "Loading members...",
+    "empty": "No members found.",
+    "columns": {
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "joinedAt": "Joined"
+    }
+  },
+  "invites": {
+    "title": "Pending Invites",
+    "loading": "Loading invites...",
+    "empty": "No pending invites.",
+    "columns": {
+      "email": "Email",
+      "role": "Role",
+      "expiresAt": "Expires"
+    },
+    "revoke": "Revoke",
+    "revoking": "Revoking...",
+    "revokeSuccess": "Invite revoked successfully.",
+    "revokeError": "Failed to revoke invite. Please try again."
+  },
+  "inviteForm": {
+    "title": "Invite Someone",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "colleague@example.com",
+    "submit": "Send invite",
+    "submitting": "Sending...",
+    "success": "Invite sent successfully!",
+    "errors": {
+      "invalidEmail": "Please enter a valid email address.",
+      "generic": "Failed to send invite. Please try again.",
+      "alreadyMember": "This user is already a member of the organization.",
+      "alreadyInvited": "This email already has a pending invite."
+    }
+  }
+}

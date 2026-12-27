@@ -1,0 +1,13 @@
+{
+  "fallback": "Something went wrong. Please try again.",
+  "WORKSPACE_NOT_FOUND": "This workspace no longer exists. Pick another one and try again.",
+  "WORKSPACE_ACCESS_DENIED": "You don't have access to this workspace.",
+  "QUOTA_EXCEEDED": "You've used all {{quota}} contents in your plan for this period.",
+  "GENERATION_DISPATCH_FAILED": "We couldn't start the generation. Please try again in a moment.",
+  "GENERATION_PROFILE_MISSING": "This workspace has no Brand DNA set up yet. Complete onboarding before generating content.",
+  "GENERATION_AI_PARSE_FAILED": "The AI returned an unexpected response. Try generating again — rephrasing the topic usually helps.",
+  "GENERATION_UNKNOWN_FORMAT": "This content format isn't supported. Pick another format and try again.",
+  "GENERATION_INTERNAL": "Generation failed unexpectedly. Please try again.",
+  "TRIAL_NOT_ACTIVE": "Your trial is no longer active. Refresh the page and try again.",
+  "PAYMENT_FAILED": "We couldn't process the payment. Please check your billing details."
+}

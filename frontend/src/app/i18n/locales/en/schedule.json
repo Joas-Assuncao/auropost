@@ -1,0 +1,82 @@
+{
+  "list": {
+    "title": "Schedules",
+    "backButton": "Back to workspace",
+    "createNew": "New schedule",
+    "loading": "Loading schedules...",
+    "empty": "No schedules created for this workspace yet."
+  },
+  "create": {
+    "title": "New schedule",
+    "subtitle": "Pick an eligible content, platform, and date/time.",
+    "submit": "Create schedule",
+    "submitting": "Creating...",
+    "cancel": "Cancel",
+    "noEligibleContent": "No eligible content available. Generate or approve content before scheduling.",
+    "fields": {
+      "content": "Content",
+      "contentPlaceholder": "Select a content",
+      "platform": "Platform",
+      "scheduledAt": "Date and time"
+    },
+    "errors": {
+      "contentRequired": "Select a content",
+      "platformRequired": "Select a platform",
+      "dateRequired": "Select date and time",
+      "dateInvalid": "Invalid date"
+    },
+    "imagePreview": {
+      "title": "Image preview",
+      "alt": "Post image preview",
+      "adjustCrop": "Adjust framing",
+      "method": {
+        "smartcrop": "smartcrop",
+        "outpaint": "outpaint",
+        "manual": "manual"
+      }
+    },
+    "cropModal": {
+      "title": "Adjust framing",
+      "zoom": "Zoom",
+      "save": "Apply",
+      "cancel": "Cancel"
+    }
+  },
+  "edit": {
+    "title": "Edit schedule",
+    "submit": "Save changes",
+    "submitting": "Saving..."
+  },
+  "details": {
+    "backButton": "Back to list",
+    "loading": "Loading schedule...",
+    "scheduling": "Scheduling",
+    "scheduledAt": "Scheduled at",
+    "publishedAt": "Published at",
+    "preview": "Preview",
+    "caption": "Caption",
+    "approve": "Approve",
+    "reject": "Reject",
+    "edit": "Edit",
+    "cancel": "Cancel schedule",
+    "reactivate": "Reschedule"
+  },
+  "status": {
+    "pending_approval": "Pending approval",
+    "scheduled": "Scheduled",
+    "publishing": "Publishing",
+    "published": "Published",
+    "failed": "Failed",
+    "canceled": "Canceled"
+  },
+  "platforms": {
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
+    "twitter": "X / Twitter",
+    "tiktok": "TikTok"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again."
+  }
+}

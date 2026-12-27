@@ -1,0 +1,117 @@
+{
+  "selector": {
+    "label": "Current Workspace",
+    "placeholder": "Select a workspace",
+    "empty": "No workspaces yet"
+  },
+  "title": "Workspaces",
+  "subtitle": "Manage your workspaces to organize content by brand or client",
+  "createButton": "New Workspace",
+  "defaultName": "New Workspace",
+  "loading": "Loading workspaces...",
+  "empty": "You don't have any workspaces yet. Create one to get started.",
+  "errors": {
+    "generic": "Something went wrong. Please try again."
+  },
+  "details": {
+    "title": "Workspace Details",
+    "editButton": "Edit Workspace",
+    "backButton": "Back to Workspaces",
+    "loading": "Loading workspace...",
+    "notFound": "Workspace not found.",
+    "sections": {
+      "general": "General",
+      "onboarding": "Brand Profile",
+      "personas": "Personas"
+    },
+    "fields": {
+      "name": "Name",
+      "industry": "Industry",
+      "businessDescription": "Business Description",
+      "productsServices": "Products & Services",
+      "competitors": "Competitors",
+      "positioning": "Positioning",
+      "visualStyle": "Visual Style",
+      "visualIdentity": "Visual Identity",
+      "voiceTones": "Voice Tones"
+    },
+    "logo": {
+      "preview": "Brand logo",
+      "editLogo": "Click to change logo",
+      "hint": "SVG recommended · PNG and JPEG also accepted · max 5 MB"
+    },
+    "noOnboarding": "No brand profile configured yet.",
+    "viewContentsButton": "View Contents",
+    "viewSchedulesButton": "View Schedules",
+    "viewIntegrationsButton": "Connected Channels",
+    "generateContentButton": "Generate New Content"
+  },
+  "edit": {
+    "title": "Edit Workspace",
+    "backButton": "Cancel",
+    "sections": {
+      "general": "General",
+      "onboarding": "Brand Profile"
+    },
+    "fields": {
+      "name": "Name",
+      "namePlaceholder": "e.g. My Brand, Client XYZ",
+      "industry": "Industry",
+      "industryPlaceholder": "Select an industry",
+      "businessDescription": "Business Description",
+      "businessDescriptionPlaceholder": "Describe your business...",
+      "productsServices": "Products & Services",
+      "productsServicesPlaceholder": "List your main products or services...",
+      "competitors": "Competitors",
+      "competitorsPlaceholder": "List your main competitors...",
+      "positioning": "Positioning",
+      "positioningPlaceholder": "How does your brand position itself in the market?",
+      "visualStyle": "Visual Style",
+      "visualStylePlaceholder": "e.g. editorial, minimalist, vibrant...",
+      "visualIdentity": "Visual Identity",
+      "visualIdentityPlaceholder": "Describe your visual identity guidelines...",
+      "voiceTones": "Voice Tones",
+      "voiceTonePlaceholder": "e.g. professional, casual...",
+      "approvedVocabulary": "Approved Vocabulary",
+      "approvedVocabularyPlaceholder": "e.g. innovative, sustainable...",
+      "forbiddenTerms": "Forbidden Terms",
+      "forbiddenTermsPlaceholder": "e.g. cheap, inferior..."
+    },
+    "anchorImage": {
+      "title": "Visual Reference Image",
+      "hint": "Upload a post you want to use as a visual anchor for palette and style consistency. It will be analyzed automatically.",
+      "upload": "Upload image",
+      "replace": "Replace",
+      "remove": "Remove",
+      "uploading": "Uploading...",
+      "analyzing": "Analyzing visual reference...",
+      "showDescription": "View extracted description",
+      "hideDescription": "Hide description",
+      "previewAlt": "Visual reference image",
+      "failed": "Failed to analyze the image. Try replacing it.",
+      "errorType": "Only PNG and JPEG are supported.",
+      "errorSize": "Image must be at most 5 MB.",
+      "errorUpload": "Error uploading image. Please try again.",
+      "errorDelete": "Error removing image. Please try again."
+    },
+    "fieldDescriptions": {
+      "businessDescription": "Foundation for all AI content — describe what your company does, who it serves, and what sets it apart.",
+      "productsServices": "List your main products or services. The more specific you are, the better the AI can reference them.",
+      "competitors": "Name your key competitors. Helps position your brand and keep generated content clearly differentiated.",
+      "positioning": "Your unique market position in one or two sentences. Guides the overarching message of every piece.",
+      "visualStyle": "The aesthetic feeling of your brand (e.g. minimalist, bold, handcrafted). Shapes the tone of generated copy.",
+      "visualIdentity": "Your visual guidelines — colors, typography, imagery style — for coherent AI-generated creative.",
+      "voiceTones": "How your brand communicates (e.g. professional, playful). Each tag directly shapes the AI's writing style.",
+      "approvedVocabulary": "Words and phrases the AI should actively use in your content.",
+      "forbiddenTerms": "Words and phrases the AI must never use for your brand."
+    },
+    "submit": "Save Changes",
+    "submitting": "Saving...",
+    "success": "Workspace updated successfully!",
+    "errors": {
+      "nameRequired": "Workspace name is required",
+      "industryRequired": "Please select an industry",
+      "generic": "Something went wrong. Please try again."
+    }
+  }
+}

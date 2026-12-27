@@ -1,0 +1,36 @@
+billingApi:
+  handler: src/main/functions/billing/api.handler
+  description: Billing — plans, checkout, subscription, portal, payment webhook (nova arquitetura, zero FastAPI)
+  timeout: 29
+  memorySize: 512
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref PaymentsLambdaLayer
+  package:
+    patterns:
+      - 'src/**'
+      - 'shared/**'
+      - '!**/__pycache__/**'
+      - '!**/*.pyc'
+  events:
+    - httpApi:
+        method: POST
+        path: /billing/checkout-session
+    - httpApi:
+        method: GET
+        path: /billing/plans
+    - httpApi:
+        method: GET
+        path: /billing/subscription
+    - httpApi:
+        method: POST
+        path: /billing/portal-session
+    - httpApi:
+        method: POST
+        path: /billing/subscription/change
+    - httpApi:
+        method: POST
+        path: /billing/subscription/end-trial
+    - httpApi:
+        method: POST
+        path: /billing/webhooks/stripe

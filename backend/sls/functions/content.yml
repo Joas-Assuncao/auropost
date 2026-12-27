@@ -1,0 +1,143 @@
+contentApi:
+  handler: src/main/functions/content/api.handler
+  description: Content CRUD — generate, get, list, mark-ready, image-variant, update, delete, update-images, regenerate-images
+  timeout: 90
+  memorySize: 512
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref PaymentsLambdaLayer
+  package:
+    patterns:
+      - "shared/**"
+      - "src/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+  environment:
+    CONTENT_GENERATE_WORKER_ARN:
+      Fn::GetAtt: [ContentGenerateWorkerLambdaFunction, Arn]
+    IMAGE_ADAPTER_LAMBDA_ARN:
+      Fn::GetAtt: [ImageAdapterLambdaFunction, Arn]
+    CONTENT_GENERATE_IMAGES_WORKER_ARN:
+      Fn::GetAtt: [ContentGenerateImagesWorkerLambdaFunction, Arn]
+  events:
+    - httpApi:
+        method: POST
+        path: /content/generate
+    - httpApi:
+        method: GET
+        path: /content/{content_id}
+    - httpApi:
+        method: GET
+        path: /workspaces/{workspace_id}/contents
+    - httpApi:
+        method: PATCH
+        path: /content/{content_id}/ready
+    - httpApi:
+        method: POST
+        path: /content-images/{content_image_id}/variants
+    - httpApi:
+        method: PATCH
+        path: /content/{content_id}
+    - httpApi:
+        method: DELETE
+        path: /content/{content_id}
+    - httpApi:
+        method: PATCH
+        path: /content/{content_id}/images
+    - httpApi:
+        method: POST
+        path: /content/{content_id}/images/regenerate
+    - httpApi:
+        method: POST
+        path: /content/{content_id}/images/retry
+    - httpApi:
+        method: GET
+        path: /content/{content_id}/export
+    - httpApi:
+        method: GET
+        path: /content/image-models
+
+contentGenerateWorker:
+  handler: src/main/functions/content/generate_worker.handler
+  description: Async worker — calls AI provider and updates Content record
+  onError: !GetAtt WorkerDlq.Arn
+  memorySize: 1024
+  timeout: 300
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref AiLambdaLayer
+  package:
+    patterns:
+      - "shared/**"
+      - "src/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+  environment:
+    CONTENT_GENERATE_IMAGES_WORKER_ARN:
+      Fn::GetAtt: [ContentGenerateImagesWorkerLambdaFunction, Arn]
+
+contentGenerateImagesWorker:
+  handler: src/main/functions/content/images_worker.handler
+  description: Async worker — generates images via multi-provider fallback and uploads to S3
+  onError: !GetAtt WorkerDlq.Arn
+  memorySize: 1024
+  timeout: 900
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref AiLambdaLayer
+    - !Ref PaymentsLambdaLayer
+  package:
+    patterns:
+      - "shared/**"
+      - "src/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+
+imageAdapter:
+  handler: src/main/functions/content/image_adapter.handler
+  description: Sync worker — smartcrop + outpainting adaptation to platform aspect ratio (Pillow isolated here)
+  memorySize: 2048
+  timeout: 60
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref ImageLambdaLayer
+    - !Ref AiLambdaLayer
+  package:
+    patterns:
+      - "shared/**"
+      - "src/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+
+contentPublishInstagramWorker:
+  handler: src/main/functions/content/publish_instagram_worker.handler
+  description: Async worker — publishes ONE ContentPublication to Instagram via Meta Graph API
+  onError: !GetAtt WorkerDlq.Arn
+  memorySize: 512
+  timeout: 60
+  layers:
+    - !Ref BaseDbLambdaLayer
+  package:
+    patterns:
+      - "shared/**"
+      - "src/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+  environment:
+    IMAGE_ADAPTER_LAMBDA_ARN:
+      Fn::GetAtt: [ImageAdapterLambdaFunction, Arn]
+
+contentPublishLinkedinWorker:
+  handler: src/main/functions/content/publish_linkedin_worker.handler
+  description: Async worker — publishes ONE ContentPublication to LinkedIn via Posts API
+  onError: !GetAtt WorkerDlq.Arn
+  memorySize: 512
+  timeout: 60
+  layers:
+    - !Ref BaseDbLambdaLayer
+  package:
+    patterns:
+      - "shared/**"
+      - "src/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"

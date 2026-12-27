@@ -1,0 +1,117 @@
+{
+  "selector": {
+    "label": "Workspace Actual",
+    "placeholder": "Seleccionar workspace",
+    "empty": "Sin workspaces aún"
+  },
+  "title": "Workspaces",
+  "subtitle": "Gestiona tus workspaces para organizar contenido por marca o cliente",
+  "createButton": "Nuevo Workspace",
+  "defaultName": "Nuevo Workspace",
+  "loading": "Cargando workspaces...",
+  "empty": "Aún no tienes ningún workspace. Crea uno para empezar.",
+  "errors": {
+    "generic": "Algo salió mal. Por favor, inténtalo de nuevo."
+  },
+  "details": {
+    "title": "Detalles del Workspace",
+    "editButton": "Editar Workspace",
+    "backButton": "Volver a Workspaces",
+    "loading": "Cargando workspace...",
+    "notFound": "Workspace no encontrado.",
+    "sections": {
+      "general": "General",
+      "onboarding": "Perfil de Marca",
+      "personas": "Personas"
+    },
+    "fields": {
+      "name": "Nombre",
+      "industry": "Industria",
+      "businessDescription": "Descripción del Negocio",
+      "productsServices": "Productos & Servicios",
+      "competitors": "Competidores",
+      "positioning": "Posicionamiento",
+      "visualStyle": "Estilo Visual",
+      "visualIdentity": "Identidad Visual",
+      "voiceTones": "Tonos de Voz"
+    },
+    "logo": {
+      "preview": "Logo de la marca",
+      "editLogo": "Haz clic para cambiar el logo",
+      "hint": "SVG recomendado · PNG y JPEG también aceptados · máx. 5 MB"
+    },
+    "noOnboarding": "Todavía no hay perfil de marca configurado.",
+    "viewContentsButton": "Ver Contenidos",
+    "viewSchedulesButton": "Ver Programaciones",
+    "viewIntegrationsButton": "Canales Conectados",
+    "generateContentButton": "Generar Nuevo Contenido"
+  },
+  "edit": {
+    "title": "Editar Workspace",
+    "backButton": "Cancelar",
+    "sections": {
+      "general": "General",
+      "onboarding": "Perfil de Marca"
+    },
+    "fields": {
+      "name": "Nombre",
+      "namePlaceholder": "ej: Mi Marca, Cliente XYZ",
+      "industry": "Industria",
+      "industryPlaceholder": "Selecciona una industria",
+      "businessDescription": "Descripción del Negocio",
+      "businessDescriptionPlaceholder": "Describe tu negocio...",
+      "productsServices": "Productos & Servicios",
+      "productsServicesPlaceholder": "Lista tus principales productos o servicios...",
+      "competitors": "Competidores",
+      "competitorsPlaceholder": "Lista tus principales competidores...",
+      "positioning": "Posicionamiento",
+      "positioningPlaceholder": "¿Cómo se posiciona tu marca en el mercado?",
+      "visualStyle": "Estilo Visual",
+      "visualStylePlaceholder": "ej: editorial, minimalista, vibrante...",
+      "visualIdentity": "Identidad Visual",
+      "visualIdentityPlaceholder": "Describe las directrices de tu identidad visual...",
+      "voiceTones": "Tonos de Voz",
+      "voiceTonePlaceholder": "ej: profesional, informal...",
+      "approvedVocabulary": "Vocabulario Aprobado",
+      "approvedVocabularyPlaceholder": "ej: innovador, sostenible...",
+      "forbiddenTerms": "Términos Prohibidos",
+      "forbiddenTermsPlaceholder": "ej: barato, inferior..."
+    },
+    "anchorImage": {
+      "title": "Imagen de Referencia Visual",
+      "hint": "Sube un post tuyo que sirva de ancla para la paleta y el estilo del feed. El contenido será analizado automáticamente.",
+      "upload": "Subir imagen",
+      "replace": "Reemplazar",
+      "remove": "Eliminar",
+      "uploading": "Subiendo...",
+      "analyzing": "Analizando referencia visual...",
+      "showDescription": "Ver descripción extraída",
+      "hideDescription": "Ocultar descripción",
+      "previewAlt": "Imagen de referencia visual",
+      "failed": "Error al analizar la imagen. Intenta reemplazarla.",
+      "errorType": "Solo se admiten PNG y JPEG.",
+      "errorSize": "La imagen debe pesar como máximo 5 MB.",
+      "errorUpload": "Error al subir la imagen. Inténtalo de nuevo.",
+      "errorDelete": "Error al eliminar la imagen. Inténtalo de nuevo."
+    },
+    "fieldDescriptions": {
+      "businessDescription": "Base de todo el contenido generado por IA — describe qué hace tu empresa, a quién sirve y qué la diferencia.",
+      "productsServices": "Lista tus principales productos o servicios. Cuanto más específico, mejor los puede referenciar la IA.",
+      "competitors": "Nombra tus competidores clave. Ayuda a posicionar la marca y mantener el contenido claramente diferenciado.",
+      "positioning": "Tu posición única en el mercado en una o dos frases. Guía el mensaje central de cada pieza.",
+      "visualStyle": "La sensación estética de tu marca (ej. minimalista, audaz, artesanal). Da forma al tono del contenido generado.",
+      "visualIdentity": "Tus pautas visuales — colores, tipografía, estilo de imagen — para creativos coherentes de IA.",
+      "voiceTones": "Cómo se comunica tu marca (ej. profesional, lúdico). Cada etiqueta da forma directamente al estilo de escritura de la IA.",
+      "approvedVocabulary": "Palabras y frases que la IA debe usar activamente en tu contenido.",
+      "forbiddenTerms": "Palabras y frases que la IA nunca debe usar para tu marca."
+    },
+    "submit": "Guardar Cambios",
+    "submitting": "Guardando...",
+    "success": "¡Workspace actualizado con éxito!",
+    "errors": {
+      "nameRequired": "El nombre del workspace es obligatorio",
+      "industryRequired": "Por favor, selecciona una industria",
+      "generic": "Algo salió mal. Por favor, inténtalo de nuevo."
+    }
+  }
+}

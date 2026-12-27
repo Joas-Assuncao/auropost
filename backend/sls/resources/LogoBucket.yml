@@ -1,0 +1,36 @@
+LogoBucket:
+  Type: AWS::S3::Bucket
+  DeletionPolicy: ${self:custom.cfnDeletionPolicy.${self:provider.stage}, 'Delete'}
+  Properties:
+    BucketName: ${self:service}-${self:provider.stage}-logos
+    CorsConfiguration:
+      CorsRules:
+        - AllowedHeaders:
+            - "*"
+          AllowedMethods:
+            - GET
+            - PUT
+          AllowedOrigins:
+            - "*"
+          ExposedHeaders:
+            - ETag
+          MaxAge: 3000
+    PublicAccessBlockConfiguration:
+      BlockPublicAcls: false
+      BlockPublicPolicy: false
+      IgnorePublicAcls: false
+      RestrictPublicBuckets: false
+
+LogoBucketPolicy:
+  Type: AWS::S3::BucketPolicy
+  Properties:
+    Bucket:
+      Ref: LogoBucket
+    PolicyDocument:
+      Version: "2012-10-17"
+      Statement:
+        - Effect: Allow
+          Principal: "*"
+          Action: s3:GetObject
+          Resource:
+            Fn::Sub: "arn:aws:s3:::${LogoBucket}/*"

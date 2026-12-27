@@ -1,0 +1,126 @@
+{
+  "title": "Política de Privacidad",
+  "lastUpdated": "Última actualización: 3 de junio de 2026",
+  "intro": "Esta Política de Privacidad describe cómo Auropost recopila, usa, almacena y protege la información de los usuarios de la plataforma auropost.app. Al utilizar nuestros servicios, usted acepta las prácticas descritas en este documento.",
+
+  "controller": {
+    "title": "1. Responsable del Tratamiento",
+    "body": "El responsable del tratamiento de sus datos personales es Auropost (auropost.app). Para preguntas relacionadas con la privacidad y la protección de datos, contáctenos en: privacy@auropost.app."
+  },
+
+  "dataCollected": {
+    "title": "2. Datos que Recopilamos",
+    "intro": "Recopilamos los siguientes datos para proporcionar y mejorar nuestros servicios:",
+    "items": [
+      "Nombre completo y dirección de correo electrónico (proporcionados en el registro).",
+      "Contraseña almacenada en formato cifrado (hash) — nunca en texto plano.",
+      "Identificador de Google (Google ID) si elige autenticación a través de Google OAuth.",
+      "Identificador Cognito (sub) — ID interno generado por el sistema de autenticación AWS Cognito.",
+      "Datos de uso de la plataforma: contenidos creados, programaciones, aprobaciones e interacciones con la interfaz.",
+      "Tokens de acceso a redes sociales (Meta/Instagram, Facebook, LinkedIn) cuando conecta sus cuentas.",
+      "Información de pago gestionada íntegramente por Stripe (no almacenamos datos de tarjetas de crédito).",
+      "Dirección IP y datos de sesión con fines de seguridad y prevención del fraude."
+    ]
+  },
+
+  "socialIntegrations": {
+    "title": "3. Integraciones con Redes Sociales (Meta/Instagram, Facebook, LinkedIn, Google)",
+    "body": "Auropost utiliza la Plataforma Meta (Instagram Graph API, Facebook Graph API) y otras APIs de redes sociales para permitirle publicar, programar y gestionar contenidos directamente desde nuestra plataforma. Al conectar su cuenta de Meta/Instagram u otra red social, nos autoriza a:",
+    "items": [
+      "Acceder a información básica del perfil (nombre, ID de usuario, foto de perfil).",
+      "Publicar contenido (fotos, videos, texto) en su nombre en las plataformas conectadas.",
+      "Leer métricas de publicaciones para mostrarlas en informes dentro de la plataforma.",
+      "Gestionar la programación de publicaciones según sus instrucciones."
+    ],
+    "declaration": "Declaramos expresamente que: (a) no vendemos, transferimos ni utilizamos datos obtenidos de las APIs de Meta con fines publicitarios propios o de terceros; (b) los tokens de acceso se almacenan de forma segura y se utilizan exclusivamente para los fines autorizados por usted; (c) puede revocar el acceso en cualquier momento desde la página de configuración de Auropost o directamente en la configuración de la plataforma social.",
+    "deletion": "Para solicitar la eliminación de los datos vinculados a su cuenta de Meta/Instagram, contáctenos en privacy@auropost.app o vaya a Configuración → Integraciones → Desconectar cuenta dentro de Auropost."
+  },
+
+  "aiContent": {
+    "title": "4. Generación de Contenido con Inteligencia Artificial",
+    "body": "Auropost utiliza proveedores de IA (incluyendo, entre otros, OpenAI, Anthropic, Google y otros) para generar textos e imágenes según lo solicitado por el usuario. Los datos que proporciona como contexto para la generación (briefs, ideas, descripciones) pueden transmitirse a estos proveedores de acuerdo con sus políticas de privacidad. Las imágenes generadas o cargadas por el usuario se almacenan en servicios de almacenamiento en la nube (Amazon S3). No utilizamos su contenido para entrenar modelos de IA propios."
+  },
+
+  "payments": {
+    "title": "5. Pagos",
+    "body": "El procesamiento de pagos es realizado exclusivamente por Stripe (stripe.com). Auropost no almacena datos de tarjetas de crédito, débito u otra información financiera sensible. Al realizar una compra, también está sujeto a la Política de Privacidad de Stripe."
+  },
+
+  "purposes": {
+    "title": "6. Finalidades del Tratamiento y Base Legal",
+    "intro": "Tratamos sus datos para las siguientes finalidades:",
+    "items": [
+      "Prestación de los servicios contratados (base legal: ejecución de contrato).",
+      "Autenticación y seguridad de la cuenta (base legal: interés legítimo y obligación legal).",
+      "Envío de notificaciones transaccionales (base legal: ejecución de contrato).",
+      "Mejora de servicios mediante análisis de uso agregado y anonimizado (base legal: interés legítimo).",
+      "Cumplimiento de obligaciones legales y reglamentarias (base legal: obligación legal)."
+    ]
+  },
+
+  "thirdParties": {
+    "title": "7. Compartición con Terceros",
+    "intro": "Sus datos personales pueden compartirse con los siguientes subprocesadores:",
+    "items": [
+      "Amazon Web Services (AWS) — infraestructura de computación en la nube, autenticación (Cognito) y almacenamiento (S3).",
+      "Stripe — procesamiento de pagos.",
+      "Proveedores de IA (OpenAI, Anthropic, Google, entre otros) — exclusivamente para la generación de contenido solicitado por el usuario.",
+      "Meta Platforms (Instagram/Facebook) y LinkedIn — publicación de contenido autorizada por el usuario.",
+      "Neon / PostgreSQL — base de datos en la nube donde se almacena la información de la cuenta."
+    ],
+    "footer": "No vendemos, alquilamos ni compartimos sus datos personales con fines de marketing de terceros."
+  },
+
+  "retention": {
+    "title": "8. Retención de Datos",
+    "body": "Conservamos sus datos durante el tiempo necesario para la prestación de servicios y el cumplimiento de obligaciones legales. Tras el cierre de la cuenta, los datos se conservan hasta 90 días antes de su eliminación definitiva, salvo obligación legal de retención por un período superior."
+  },
+
+  "rights": {
+    "title": "9. Sus Derechos",
+    "intro": "De acuerdo con el RGPD (para usuarios de la UE) y las leyes de protección de datos aplicables, usted tiene derecho a:",
+    "items": [
+      "Confirmación y acceso a sus datos personales.",
+      "Corrección de datos incompletos, inexactos o desactualizados.",
+      "Eliminación de datos que ya no sean necesarios.",
+      "Portabilidad de sus datos.",
+      "Supresión de datos tratados sobre la base de su consentimiento.",
+      "Información sobre la compartición con terceros.",
+      "Retirada del consentimiento en cualquier momento.",
+      "Oponerse al tratamiento en los casos previstos por la ley."
+    ],
+    "contact": "Para ejercer sus derechos, envíe una solicitud a privacy@auropost.app. Responderemos en un plazo de 15 días hábiles."
+  },
+
+  "security": {
+    "title": "10. Seguridad",
+    "body": "Adoptamos medidas técnicas y organizativas para proteger sus datos, incluyendo: cifrado de contraseñas (hashing), autenticación segura a través de AWS Cognito con tokens JWT firmados con RS256, comunicación cifrada mediante HTTPS/TLS y controles de acceso basados en roles (RBAC). Si se produce un incidente de seguridad que pueda afectar sus datos, notificaremos a las autoridades pertinentes y a los usuarios afectados dentro de los plazos exigidos por la ley."
+  },
+
+  "cookies": {
+    "title": "11. Cookies y Almacenamiento Local",
+    "body": "Utilizamos cookies y almacenamiento local (localStorage) para: mantener su sesión autenticada (token JWT), almacenar su preferencia de idioma (i18nextLng) y mejorar la experiencia del usuario. No utilizamos cookies de seguimiento de terceros con fines publicitarios."
+  },
+
+  "transfers": {
+    "title": "12. Transferencias Internacionales",
+    "body": "Sus datos pueden ser transferidos y procesados en servidores ubicados fuera de su país (incluidos los Estados Unidos), en los centros de datos de AWS y de nuestros subprocesadores. Estas transferencias cumplen con las garantías exigidas por el RGPD y la LGPD, incluidas las cláusulas contractuales estándar cuando corresponda."
+  },
+
+  "minors": {
+    "title": "13. Menores de Edad",
+    "body": "Auropost no está dirigido a menores de 13 años (o 16 en la Unión Europea). No recopilamos intencionalmente datos personales de niños. Si tenemos conocimiento de que hemos recopilado datos de un menor sin consentimiento parental, eliminaremos esa información de inmediato."
+  },
+
+  "changes": {
+    "title": "14. Cambios en esta Política",
+    "body": "Podemos actualizar esta Política de Privacidad periódicamente. Le notificaremos sobre cambios materiales por correo electrónico o mediante un aviso destacado en la plataforma. El uso continuado de los servicios tras la publicación de los cambios constituye su aceptación de la nueva política."
+  },
+
+  "contact": {
+    "title": "15. Contacto",
+    "body": "Para preguntas, solicitudes o reclamaciones relacionadas con la privacidad y la protección de datos, contáctenos:",
+    "email": "privacy@auropost.app",
+    "website": "https://app.auropost.com"
+  }
+}

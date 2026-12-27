@@ -1,0 +1,82 @@
+{
+  "list": {
+    "title": "Programaciones",
+    "backButton": "Volver al workspace",
+    "createNew": "Nueva programación",
+    "loading": "Cargando programaciones...",
+    "empty": "Aún no hay programaciones en este workspace."
+  },
+  "create": {
+    "title": "Nueva programación",
+    "subtitle": "Elige un contenido elegible, plataforma y fecha/hora.",
+    "submit": "Crear programación",
+    "submitting": "Creando...",
+    "cancel": "Cancelar",
+    "noEligibleContent": "No hay contenidos elegibles. Genera o aprueba un contenido antes de programar.",
+    "fields": {
+      "content": "Contenido",
+      "contentPlaceholder": "Selecciona un contenido",
+      "platform": "Plataforma",
+      "scheduledAt": "Fecha y hora"
+    },
+    "errors": {
+      "contentRequired": "Selecciona un contenido",
+      "platformRequired": "Selecciona una plataforma",
+      "dateRequired": "Selecciona fecha y hora",
+      "dateInvalid": "Fecha inválida"
+    },
+    "imagePreview": {
+      "title": "Vista previa de imagen",
+      "alt": "Vista previa de la imagen del post",
+      "adjustCrop": "Ajustar encuadre",
+      "method": {
+        "smartcrop": "smartcrop",
+        "outpaint": "outpaint",
+        "manual": "manual"
+      }
+    },
+    "cropModal": {
+      "title": "Ajustar encuadre",
+      "zoom": "Zoom",
+      "save": "Aplicar",
+      "cancel": "Cancelar"
+    }
+  },
+  "edit": {
+    "title": "Editar programación",
+    "submit": "Guardar cambios",
+    "submitting": "Guardando..."
+  },
+  "details": {
+    "backButton": "Volver a la lista",
+    "loading": "Cargando programación...",
+    "scheduling": "Programación",
+    "scheduledAt": "Fecha programada",
+    "publishedAt": "Publicado el",
+    "preview": "Vista previa",
+    "caption": "Caption",
+    "approve": "Aprobar",
+    "reject": "Rechazar",
+    "edit": "Editar",
+    "cancel": "Cancelar programación",
+    "reactivate": "Reprogramar"
+  },
+  "status": {
+    "pending_approval": "Pendiente de aprobación",
+    "scheduled": "Programado",
+    "publishing": "Publicando",
+    "published": "Publicado",
+    "failed": "Falló",
+    "canceled": "Cancelado"
+  },
+  "platforms": {
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
+    "twitter": "X / Twitter",
+    "tiktok": "TikTok"
+  },
+  "errors": {
+    "generic": "Algo salió mal. Inténtalo de nuevo."
+  }
+}

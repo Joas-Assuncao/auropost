@@ -1,0 +1,40 @@
+externalPostsSyncWorker:
+  handler: src/main/functions/external_posts_sync/worker.handler
+  description: Imports Instagram posts published outside Auropost and their metrics for one social account
+  memorySize: 512
+  timeout: 300
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref IntegrationsLambdaLayer
+  package:
+    patterns:
+      - "shared/**"
+      - "src/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+  destinations:
+    onError: !GetAtt WorkerDlq.Arn
+
+externalPostsSyncOrchestrator:
+  handler: src/main/functions/external_posts_sync/orchestrator.handler
+  description: Daily cron — fans out monthly external-posts refresh per Instagram account past due
+  memorySize: 512
+  timeout: 300
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref IntegrationsLambdaLayer
+  package:
+    patterns:
+      - "shared/**"
+      - "src/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+  environment:
+    EXTERNAL_POSTS_SYNC_WORKER_ARN:
+      Fn::GetAtt: [ExternalPostsSyncWorkerLambdaFunction, Arn]
+  destinations:
+    onError: !GetAtt WorkerDlq.Arn
+  events:
+    - schedule:
+        rate: rate(1 day)
+        enabled: ${self:custom.cadenceEnabled.${self:provider.stage}, false}

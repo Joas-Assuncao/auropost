@@ -1,0 +1,16 @@
+{
+  "subtitle": "Visualize os posts agendados do mês",
+  "empty": "Nenhum post agendado para este mês",
+  "today": "Hoje",
+  "prevMonth": "Mês anterior",
+  "nextMonth": "Próximo mês",
+  "weekdays": {
+    "sun": "Dom",
+    "mon": "Seg",
+    "tue": "Ter",
+    "wed": "Qua",
+    "thu": "Qui",
+    "fri": "Sex",
+    "sat": "Sáb"
+  }
+}

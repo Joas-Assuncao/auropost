@@ -1,0 +1,49 @@
+authPublicApi:
+  handler: src/main/functions/auth/public_api.handler
+  description: Auth sem DB — login, google, logout, refresh (nova arquitetura, zero FastAPI)
+  memorySize: 512
+  layers:
+    - !Ref BaseNoDbLambdaLayer
+  package:
+    patterns:
+      - 'src/**'
+      - 'shared/**'
+      - '!**/__pycache__/**'
+      - '!**/*.pyc'
+  events:
+    - httpApi:
+        method: POST
+        path: /auth/login
+    - httpApi:
+        method: GET
+        path: /auth/google
+    - httpApi:
+        method: POST
+        path: /auth/logout
+    - httpApi:
+        method: POST
+        path: /auth/refresh
+
+authAccountApi:
+  handler: src/main/functions/auth/account_api.handler
+  description: Auth com DB — register, me, google/callback (nova arquitetura, zero FastAPI)
+  timeout: 29
+  memorySize: 1024
+  layers:
+    - !Ref BaseDbLambdaLayer
+  package:
+    patterns:
+      - 'src/**'
+      - 'shared/**'
+      - '!**/__pycache__/**'
+      - '!**/*.pyc'
+  events:
+    - httpApi:
+        method: POST
+        path: /auth/register
+    - httpApi:
+        method: GET
+        path: /auth/me
+    - httpApi:
+        method: GET
+        path: /auth/google/callback

@@ -1,0 +1,65 @@
+{
+  "nav": "Planning",
+  "title": "Editorial Planning",
+  "subtitle": "AI-generated concepts for your cycle. Approve to generate images.",
+  "status": {
+    "pending": "Pending",
+    "generating": "Generating...",
+    "ready": "Ready",
+    "failed": "Failed"
+  },
+  "item": {
+    "planned_for": "Planned for",
+    "commemorative": "Commemorative date",
+    "concept": "Concept",
+    "caption": "Caption",
+    "briefing": "Creative briefing",
+    "approve": "Approve & generate image",
+    "reject": "Reject & revise",
+    "approved": "Approved",
+    "generating_image": "Generating image...",
+    "image_ready": "Image ready"
+  },
+  "reject_modal": {
+    "title": "What didn't work?",
+    "description": "Select what needs revision and optionally add an instruction.",
+    "parts": {
+      "concept": "Creative concept",
+      "caption": "Caption",
+      "briefing": "Image briefing"
+    },
+    "note_placeholder": "Tell us what you prefer (optional)...",
+    "confirm": "Revise selected",
+    "cancel": "Cancel"
+  },
+  "replan_banner": {
+    "description": "Already revised the briefing a few times? Send us feedback and we'll redo the pending posts from scratch.",
+    "action": "Redo plan with feedback"
+  },
+  "replan_modal": {
+    "title": "Redo pending plan items",
+    "description": "Tell us what you expect from the plan. We'll only redo the posts that are still pending — approved ones stay as they are.",
+    "feedback_placeholder": "E.g.: I want a more playful, less formal tone...",
+    "confirm": "Redo with this feedback",
+    "cancel": "Cancel"
+  },
+  "toast": {
+    "plan_ready": "Your editorial plan is ready!",
+    "plan_ready_description": "Click to review the concepts.",
+    "approved": "Item approved! Generating image...",
+    "approved_description": "Once the image is ready, the post enters the Schedules queue awaiting your final approval.",
+    "rejected": "Revision requested successfully.",
+    "replanned": "Plan redone successfully!",
+    "error": "Error processing request."
+  },
+  "empty": {
+    "title": "No plan yet",
+    "description": "Your editorial plan will be generated automatically after onboarding.",
+    "expired_title": "This plan has expired",
+    "expired_description": "The period for this plan has ended and it's no longer available for review."
+  },
+  "quota_exceeded": {
+    "title": "Quota exceeded",
+    "description": "You've reached your plan's post limit. Upgrade to continue."
+  }
+}

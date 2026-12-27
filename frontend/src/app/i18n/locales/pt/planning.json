@@ -1,0 +1,65 @@
+{
+  "nav": "Planejamento",
+  "title": "Planejamento Editorial",
+  "subtitle": "Conceitos gerados pela IA para o seu ciclo. Aprove para gerar as imagens.",
+  "status": {
+    "pending": "Aguardando",
+    "generating": "Gerando...",
+    "ready": "Pronto",
+    "failed": "Falhou"
+  },
+  "item": {
+    "planned_for": "Previsto para",
+    "commemorative": "Data comemorativa",
+    "concept": "Conceito",
+    "caption": "Legenda",
+    "briefing": "Briefing criativo",
+    "approve": "Aprovar e gerar imagem",
+    "reject": "Recusar e revisar",
+    "approved": "Aprovado",
+    "generating_image": "Gerando imagem...",
+    "image_ready": "Imagem pronta"
+  },
+  "reject_modal": {
+    "title": "O que não ficou bom?",
+    "description": "Selecione o que precisa ser revisado e, se quiser, adicione uma instrução.",
+    "parts": {
+      "concept": "Conceito criativo",
+      "caption": "Legenda",
+      "briefing": "Briefing da imagem"
+    },
+    "note_placeholder": "Diga o que prefere (opcional)...",
+    "confirm": "Revisar selecionados",
+    "cancel": "Cancelar"
+  },
+  "replan_banner": {
+    "description": "Já refez o briefing algumas vezes? Envie um feedback e refazemos os posts pendentes do zero.",
+    "action": "Refazer planejamento com feedback"
+  },
+  "replan_modal": {
+    "title": "Refazer planejamento pendente",
+    "description": "Conte o que você espera do planejamento. Vamos refazer somente os posts ainda pendentes — os já aprovados continuam como estão.",
+    "feedback_placeholder": "Ex.: quero um tom mais divertido e menos formal...",
+    "confirm": "Refazer com este feedback",
+    "cancel": "Cancelar"
+  },
+  "toast": {
+    "plan_ready": "Seu planejamento editorial está pronto!",
+    "plan_ready_description": "Clique para revisar os conceitos.",
+    "approved": "Item aprovado! Gerando imagem...",
+    "approved_description": "Assim que a imagem ficar pronta, o post entra na fila de Agendamentos aguardando sua aprovação final.",
+    "rejected": "Revisão solicitada com sucesso.",
+    "replanned": "Planejamento refeito com sucesso!",
+    "error": "Erro ao processar solicitação."
+  },
+  "empty": {
+    "title": "Nenhum planejamento ainda",
+    "description": "Seu planejamento será gerado automaticamente após o onboarding.",
+    "expired_title": "Este planejamento expirou",
+    "expired_description": "O período deste planejamento terminou e ele não está mais disponível para revisão."
+  },
+  "quota_exceeded": {
+    "title": "Cota esgotada",
+    "description": "Você atingiu o limite de posts do seu plano. Faça upgrade para continuar."
+  }
+}

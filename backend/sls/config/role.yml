@@ -1,0 +1,109 @@
+# DynamoDB
+- Effect: Allow
+  Action:
+    - dynamodb:PutItem
+    - dynamodb:GetItem
+    - dynamodb:UpdateItem
+    - dynamodb:DeleteItem
+    - dynamodb:Query
+    - dynamodb:Scan
+  Resource:
+    - Fn::GetAtt: [MainTable, Arn]
+    - Fn::Join:
+        - ""
+        - - Fn::GetAtt: [MainTable, Arn]
+          - "/index/*"
+
+# Cognito — admin auth flow for email/password login + register
+- Effect: Allow
+  Action:
+    - cognito-idp:AdminInitiateAuth
+    - cognito-idp:AdminGetUser
+    - cognito-idp:SignUp
+    - cognito-idp:AdminConfirmSignUp
+    - cognito-idp:AdminUpdateUserAttributes
+  Resource:
+    - Fn::GetAtt: [UserPool, Arn]
+
+# S3 — Logo uploads (presigned PUT + public GET)
+- Effect: Allow
+  Action:
+    - s3:PutObject
+    - s3:GetObject
+  Resource:
+    Fn::Sub: "arn:aws:s3:::${self:service}-${self:provider.stage}-logos/*"
+
+# Lambda — async invoke entre funções
+- Effect: Allow
+  Action:
+    - lambda:InvokeFunction
+  Resource:
+    - Fn::Sub: "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:${self:service}-${self:provider.stage}-contentGenerateWorker"
+    - Fn::Sub: "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:${self:service}-${self:provider.stage}-contentGenerateImagesWorker"
+    - Fn::Sub: "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:${self:service}-${self:provider.stage}-contentPublishInstagramWorker"
+    - Fn::Sub: "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:${self:service}-${self:provider.stage}-contentPublishLinkedinWorker"
+    - Fn::Sub: "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:${self:service}-${self:provider.stage}-anchorImageWorker"
+    - Fn::Sub: "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:${self:service}-${self:provider.stage}-logoDescribeWorker"
+    - Fn::Sub: "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:${self:service}-${self:provider.stage}-imageAdapter"
+    - Fn::Sub: "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:${self:service}-${self:provider.stage}-editorialPlanWorker"
+    - Fn::Sub: "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:${self:service}-${self:provider.stage}-analysisWorker"
+    - Fn::Sub: "arn:${AWS::Partition}:lambda:${AWS::Region}:${AWS::AccountId}:function:${self:service}-${self:provider.stage}-insightsCollectWorker"
+
+# SQS — Lambda async failure destination (DLQ)
+- Effect: Allow
+  Action:
+    - sqs:SendMessage
+  Resource:
+    - !GetAtt WorkerDlq.Arn
+
+# EventBridge Scheduler — criar/deletar schedules one-time de publicação
+- Effect: Allow
+  Action:
+    - scheduler:CreateSchedule
+    - scheduler:DeleteSchedule
+    - scheduler:GetSchedule
+  Resource:
+    - Fn::Sub: "arn:${AWS::Partition}:scheduler:${AWS::Region}:${AWS::AccountId}:schedule/default/pub-*"
+
+# IAM — PassRole para o Scheduler assumir a target role e invocar workers
+- Effect: Allow
+  Action:
+    - iam:PassRole
+  Resource:
+    - Fn::GetAtt: [SchedulerTargetRole, Arn]
+
+# SSM — leitura de secrets em runtime
+- Effect: Allow
+  Action:
+    - ssm:GetParameter
+    - ssm:GetParameters
+    - ssm:GetParametersByPath
+  Resource:
+    - Fn::Sub: "arn:${AWS::Partition}:ssm:${AWS::Region}:${AWS::AccountId}:parameter/auropost/${self:provider.stage}/*"
+
+# S3 — upload e deleção de imagens geradas
+- Effect: Allow
+  Action:
+    - s3:PutObject
+    - s3:DeleteObject
+    - s3:ListBucket
+  Resource:
+    - Fn::GetAtt: [ImagesBucket, Arn]
+    - Fn::Join:
+        - ""
+        - - Fn::GetAtt: [ImagesBucket, Arn]
+          - "/*"
+
+# S3 — Idea Bank reference files (presigned PUT/GET + delete)
+- Effect: Allow
+  Action:
+    - s3:PutObject
+    - s3:GetObject
+    - s3:DeleteObject
+    - s3:ListBucket
+  Resource:
+    - Fn::GetAtt: [IdeaReferencesBucket, Arn]
+    - Fn::Join:
+        - ""
+        - - Fn::GetAtt: [IdeaReferencesBucket, Arn]
+          - "/*"

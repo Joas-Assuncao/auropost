@@ -1,0 +1,15 @@
+{
+  "scripts": {
+    "clean": "node -e \"const fs=require('fs'),path=require('path');function walk(d){if(!fs.existsSync(d))return;for(const e of fs.readdirSync(d,{withFileTypes:true})){const p=path.join(d,e.name);if(p.includes('.venv')||p.includes('node_modules'))continue;if(e.isDirectory()){if(e.name==='__pycache__'){fs.rmSync(p,{recursive:true,force:true});}else walk(p);}else if(e.name.endsWith('.pyc')){fs.rmSync(p,{force:true});}}}walk('.');\"",
+    "build:layers": "bash scripts/build-layer.sh base-no-db && bash scripts/build-layer.sh base-db && bash scripts/build-layer.sh image && bash scripts/build-layer.sh ai && bash scripts/build-layer.sh payments && bash scripts/build-layer.sh integrations",
+    "upload:layers:dev": "bash scripts/upload-layer.sh base-no-db dev && bash scripts/upload-layer.sh base-db dev && bash scripts/upload-layer.sh image dev && bash scripts/upload-layer.sh ai dev && bash scripts/upload-layer.sh payments dev && bash scripts/upload-layer.sh integrations dev",
+    "upload:layers:prod": "bash scripts/upload-layer.sh base-no-db prod && bash scripts/upload-layer.sh base-db prod && bash scripts/upload-layer.sh image prod && bash scripts/upload-layer.sh ai prod && bash scripts/upload-layer.sh payments prod && bash scripts/upload-layer.sh integrations prod",
+    "deploy:dev": "npm run clean && npm run build:layers && npm run upload:layers:dev && npx serverless deploy --stage dev",
+    "deploy:prod": "npm run clean && npm run build:layers && npm run upload:layers:prod && npx serverless deploy --stage prod",
+    "deploy": "npm run deploy:dev"
+  },
+  "devDependencies": {
+    "serverless": "^3.40.0",
+    "serverless-domain-manager": "^10.1.0"
+  }
+}

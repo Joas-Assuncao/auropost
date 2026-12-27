@@ -1,0 +1,221 @@
+{
+  "title": "Generate Content",
+  "subtitle": "Choose a workspace, enter a topic, and let AI create your post",
+  "backButton": "Back",
+  "form": {
+    "workspace": {
+      "label": "Workspace",
+      "placeholder": "Select a workspace"
+    },
+    "topic": {
+      "label": "Topic",
+      "placeholder": "e.g. World Cup, Spring collection launch, Black Friday"
+    },
+    "media": {
+      "label": "Media",
+      "visual": "Visual",
+      "textual": "Textual"
+    },
+    "contentType": {
+      "label": "Format",
+      "single": "Single image",
+      "carousel": "Carousel",
+      "blogArticle": "Blog article",
+      "emailCampaign": "Email campaign",
+      "videoScript": "Video script"
+    },
+    "slideCount": {
+      "label": "Number of slides (3 to 7)"
+    },
+    "withText": {
+      "on": "Complementary text on each slide",
+      "off": "No text on images"
+    },
+    "targetKeywords": {
+      "label": "Target keywords (optional)",
+      "placeholder": "e.g. specialty coffee, coffee roasting"
+    },
+    "wordCount": {
+      "label": "Article length",
+      "option": "{{count}} words"
+    },
+    "objective": {
+      "label": "Objective",
+      "promotion": "Promotion",
+      "newsletter": "Newsletter",
+      "nurture": "Nurture",
+      "reengagement": "Re-engagement"
+    },
+    "includeHeroImage": {
+      "label": "Generate a hero image"
+    },
+    "duration": {
+      "label": "Duration",
+      "option": "{{count}}s"
+    },
+    "storyboard": {
+      "label": "Generate storyboard (one frame per beat)"
+    },
+    "imageModel": {
+      "label": "Image model (internal)",
+      "default": "Default (automatic fallback)",
+      "noReferenceWarning": "This model does not use the brand logo/anchor as a reference."
+    },
+    "submit": "Generate Content",
+    "submitting": "Generating..."
+  },
+  "status": {
+    "generating": "Generating your content, please wait...",
+    "draft": "Content is ready!",
+    "failed": "Content generation failed. Please try again."
+  },
+  "result": {
+    "title": "Generated Content",
+    "titleLabel": "Title",
+    "captionLabel": "Caption"
+  },
+  "images": {
+    "title": "Select Images",
+    "counter": "{{count}} of {{total}} selected",
+    "save": "Save selection",
+    "saved": "Saved",
+    "none": "No images available yet.",
+    "modelUsed": "Model used: {{models}}"
+  },
+  "list": {
+    "title": "Generated Contents",
+    "backButton": "Back to workspace",
+    "generateNew": "Generate new content",
+    "loading": "Loading contents...",
+    "loadMore": "Load more",
+    "loadingMore": "Loading...",
+    "empty": "No contents generated yet for this workspace.",
+    "status": {
+      "concept": "Concept",
+      "generating": "Generating",
+      "draft": "Draft",
+      "review": "Review",
+      "approved": "Approved",
+      "ready": "Ready",
+      "failed": "Failed",
+      "archived": "Archived"
+    },
+    "deleteAriaLabel": "Delete {{title}}",
+    "deleteConfirmTitle": "Delete content",
+    "deleteConfirmDescription": "Are you sure you want to delete \"{{title}}\"? This action cannot be undone.",
+    "deleteConfirmButton": "Delete",
+    "deleteCancelButton": "Cancel"
+  },
+  "details": {
+    "backButton": "Back to list",
+    "markReadyButton": "Mark as ready",
+    "markingReady": "Saving...",
+    "markReadyError": "Could not mark the content as ready. Please try again.",
+    "readyBadge": "Ready",
+    "regenerateButton": "Generate again",
+    "retryButton": "Try again",
+    "retrying": "Resuming...",
+    "regenerateImagesButton": "Regenerate images",
+    "regenerateImagesInstructionsLabel": "Adjustment (optional)",
+    "regenerateImagesInstructionsPlaceholder": "e.g. use more colors, yellow text, less green",
+    "regenerateImagesHint": "Describe what to change to match your feed. Leave empty to generate new variations with the same concept.",
+    "regenerateImagesSubmit": "Regenerate",
+    "regenerateImagesCancel": "Cancel",
+    "regeneratingImages": "Regenerating images...",
+    "regenerateImagesError": "Could not regenerate the images. Please try again.",
+    "scheduleButton": "Schedule",
+    "editButton": "Edit",
+    "saveEdit": "Save",
+    "saving": "Saving...",
+    "cancelEdit": "Cancel edit",
+    "editFormTitle": "Edit content",
+    "titleLabel": "Title",
+    "editError": "Couldn't save. Please try again.",
+    "images": "Images",
+    "caption": "Caption",
+    "excerpt": "Excerpt",
+    "articleBody": "Article",
+    "subjectVariants": {
+      "label": "Subject line variants"
+    },
+    "emailPreview": {
+      "title": "Preview",
+      "desktop": "Desktop",
+      "mobile": "Mobile"
+    },
+    "videoTimeline": {
+      "title": "Script timeline",
+      "voiceover": "Voiceover",
+      "shotDirection": "Shot direction",
+      "bRoll": "B-roll",
+      "cta": "CTA",
+      "audioSuggestion": "Audio suggestion"
+    },
+    "emailActions": {
+      "title": "Use this campaign",
+      "subtitle": "Pick the option that matches where you'll send from.",
+      "copy": "Copy",
+      "copied": "Copied!",
+      "error": "Couldn't copy. Try again or use the HTML download.",
+      "formatted": {
+        "label": "Copy formatted email",
+        "hint": "Paste straight into Gmail, Outlook or Apple Mail — keeps the layout."
+      },
+      "html": {
+        "label": "Copy HTML code",
+        "hint": "For your provider's \"Import HTML\" / \"Code your own\" mode (Mailchimp, RD, Brevo)."
+      },
+      "subject": {
+        "label": "Copy subject line",
+        "hint": "The selected subject, for your provider's subject field."
+      },
+      "plainText": {
+        "label": "Copy plain text",
+        "hint": "Text-only alternative version that providers ask for."
+      }
+    },
+    "seo": {
+      "title": "SEO",
+      "scoreLabel": "SEO score",
+      "noIssues": "No issues found.",
+      "severity": {
+        "critical": "Critical",
+        "warning": "Warning",
+        "suggestion": "Suggestion"
+      }
+    },
+    "export": {
+      "md": "Markdown",
+      "txt": "Text",
+      "html": "HTML",
+      "error": "Could not export the content. Please try again."
+    },
+    "similarBadge": "Concept similar to {{count}} previous post(s)",
+    "similarModalTitle": "Posts with similar concept",
+    "similarModalClose": "Close",
+    "similarModalViewPost": "View post"
+  },
+  "toast": {
+    "generatedTitle": "Content generated!",
+    "generatedDescription": "Your content is ready for review.",
+    "failedTitle": "Generation failed",
+    "failedDescription": "Could not generate content. Please try again."
+  },
+  "errors": {
+    "workspaceRequired": "Please select a workspace",
+    "topicRequired": "Topic is required",
+    "topicMinLength": "Topic must be at least 3 characters",
+    "slideCountRange": "Number of slides must be between 3 and 7",
+    "generic": "Something went wrong. Please try again."
+  },
+  "selector": {
+    "title": "Contents",
+    "subtitle": "Pick a workspace to view its contents",
+    "selectPrompt": "Choose a workspace to view its contents",
+    "loadingWorkspaces": "Loading workspaces...",
+    "noWorkspaces": "You don't have any workspace yet. Create one to start generating content.",
+    "createWorkspace": "Create workspace",
+    "currentWorkspace": "Workspace: {{name}}",
+    "changeWorkspace": "Change workspace"
+  }
+}

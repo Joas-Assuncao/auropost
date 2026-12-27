@@ -1,0 +1,42 @@
+insightsCollectWorker:
+  handler: src/main/functions/insights/collect_worker.handler
+  description: Fetches Instagram post metrics for a batch of publications from one social account
+  memorySize: 512
+  timeout: 300
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref IntegrationsLambdaLayer
+  package:
+    patterns:
+      - "shared/**"
+      - "src/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+  destinations:
+    onError: !GetAtt WorkerDlq.Arn
+
+cadenceOrchestrator:
+  handler: src/main/functions/insights/cadence_orchestrator.handler
+  description: Recurring cron — fans out metric collection, monthly replanning and empty-queue alerts per workspace
+  memorySize: 512
+  timeout: 300
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref IntegrationsLambdaLayer
+  package:
+    patterns:
+      - "shared/**"
+      - "src/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+  environment:
+    EDITORIAL_PLAN_WORKER_ARN:
+      Fn::GetAtt: [EditorialPlanWorkerLambdaFunction, Arn]
+    INSIGHTS_COLLECT_WORKER_ARN:
+      Fn::GetAtt: [InsightsCollectWorkerLambdaFunction, Arn]
+  destinations:
+    onError: !GetAtt WorkerDlq.Arn
+  events:
+    - schedule:
+        rate: ${self:custom.cadenceRate.${self:provider.stage}, "rate(1 hour)"}
+        enabled: ${self:custom.cadenceEnabled.${self:provider.stage}, false}

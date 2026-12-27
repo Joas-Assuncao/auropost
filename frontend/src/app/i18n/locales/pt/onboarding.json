@@ -1,0 +1,196 @@
+{
+  "progress": {
+    "stepOf": "Etapa {{current}} de {{total}}",
+    "estimatedMinutes": "~{{minutes}} min restantes"
+  },
+  "navigation": {
+    "back": "← Voltar",
+    "next": "Continuar",
+    "skip": "Pular por agora"
+  },
+  "steps": {
+    "step1": "Conta e Marca",
+    "step2": "Identidade Visual",
+    "step3": "Brand DNA",
+    "step4": "Público-Alvo",
+    "step5": "Conectar Canais",
+    "step6": "Primeira Entrega"
+  },
+  "error": {
+    "title": "Algo deu errado",
+    "description": "Ocorreu um erro inesperado nesta etapa.",
+    "retry": "Tentar novamente"
+  },
+  "auth": {
+    "emailExists": "Já existe uma conta com este e-mail. Por favor, faça login."
+  },
+  "step1": {
+    "title": "Conte-nos sobre sua marca",
+    "companyName": "Nome da empresa / marca",
+    "companyNamePlaceholder": "ex.: Acme Ltda.",
+    "industry": "Setor",
+    "industryPlaceholder": "Selecione seu setor",
+    "industries": {
+      "technology": "Tecnologia",
+      "retail": "Varejo",
+      "food_beverage": "Alimentação & Bebidas",
+      "health_wellness": "Saúde & Bem-estar",
+      "education": "Educação",
+      "finance": "Finanças",
+      "real_estate": "Imóveis",
+      "entertainment": "Entretenimento",
+      "fashion": "Moda",
+      "automotive": "Automotivo",
+      "travel": "Viagens",
+      "food": "Alimentação",
+      "health": "Saúde",
+      "services": "Serviços",
+      "luxury": "Luxo & Premium",
+      "construction": "Construção & Reforma",
+      "other": "Outro"
+    },
+    "timezone": "Fuso horário",
+    "timezoneBrazil": "Brasil",
+    "timezoneUS": "Estados Unidos",
+    "logo": "Logo da marca",
+    "logoHint": "SVG recomendado · PNG e JPEG também aceitos · máx. 5 MB",
+    "logoSizeError": "O arquivo excede o limite de 5 MB. Escolha um arquivo menor.",
+    "logoTypeError": "Apenas arquivos PNG, JPEG e SVG são aceitos.",
+    "logoUploadError": "Falha ao enviar o logo. Tente novamente.",
+    "logoUploading": "Enviando...",
+    "siteUrl": "URL do site (opcional)",
+    "siteUrlPlaceholder": "https://seusite.com.br",
+    "instagramUrl": "URL do Instagram (opcional)",
+    "instagramUrlPlaceholder": "https://instagram.com/suamarca",
+    "analysisNote": "Vamos analisar seu site em segundo plano para sugerir cores, logo e descrição da marca automaticamente.",
+    "validationRequired": "Este campo é obrigatório",
+    "validationUrl": "Insira uma URL válida"
+  },
+  "step2Visual": {
+    "title": "Identidade Visual",
+    "subtitle": "Logo, cores e estilo — a cara da sua marca",
+    "logo": "Logo da marca",
+    "logoHint": "SVG recomendado · PNG e JPEG também aceitos · máx. 5 MB",
+    "logoUploading": "Enviando...",
+    "logoUploadError": "Falha ao enviar o logo. Tente novamente.",
+    "logoSizeError": "O arquivo excede o limite de 5 MB.",
+    "logoTypeError": "Apenas PNG, JPEG e SVG são aceitos.",
+    "analyzingTitle": "Buscando informações da sua marca…",
+    "analyzingDescription": "Estamos analisando o site informado para sugerir cores, logo e descrição automaticamente.",
+    "fillManually": "Preencher manualmente",
+    "colorPalette": "Paleta de cores (máx. 3 cores)",
+    "colorPaletteAdd": "Adicionar cor",
+    "visualStyle": "Estilo visual",
+    "visualStylePlaceholder": "Outro (digite e pressione Enter)",
+    "visualStyleOptions": {
+      "minimalist": "Minimalista",
+      "bold": "Bold",
+      "artisanal": "Artesanal",
+      "modern": "Moderno",
+      "elegant": "Elegante",
+      "playful": "Divertido",
+      "vintage": "Vintage",
+      "luxury": "Luxo"
+    },
+    "validation": {
+      "invalidHex": "A cor deve ser um código hex válido (ex.: #FF5733)",
+      "colorPaletteMax": "Máximo de 3 cores permitido"
+    }
+  },
+  "step2": {
+    "validation": {
+      "voiceTonesRequired": "Adicione pelo menos um tom de voz",
+      "invalidHex": "A cor deve ser um código hex válido (ex.: #FF5733)",
+      "colorPaletteMax": "Máximo de 3 cores permitido"
+    },
+    "title": "Seu Brand DNA",
+    "analyzingTitle": "Analisando sua marca…",
+    "analyzingDescription": "Estamos estudando seu site e redes sociais. Você pode aguardar ou preencher manualmente.",
+    "fillManually": "Preencher manualmente",
+    "aiBadge": "Gerado pela IA",
+    "editedBadge": "Editado por você",
+    "voiceTones": "Tons de voz da marca",
+    "voiceTonesPlaceholder": "Outro (digite e pressione Enter)",
+    "voiceToneOptions": {
+      "professional": "Profissional",
+      "friendly": "Amigável",
+      "inspirational": "Inspirador",
+      "humorous": "Bem-humorado",
+      "bold": "Ousado",
+      "authoritative": "Autoridade",
+      "casual": "Casual",
+      "empathetic": "Empático"
+    },
+    "colorPalette": "Paleta de cores (máx. 3 cores)",
+    "colorPaletteAdd": "Adicionar cor",
+    "visualStyle": "Estilo visual",
+    "approvedVocabulary": "Vocabulário aprovado",
+    "approvedVocabularyPlaceholder": "Adicione uma palavra ou frase",
+    "forbiddenTerms": "Termos proibidos",
+    "forbiddenTermsPlaceholder": "Adicione um termo a evitar",
+    "competitors": "Concorrentes",
+    "competitorsPlaceholder": "Adicione uma marca concorrente",
+    "businessDescription": "Descrição do negócio",
+    "businessDescriptionPlaceholder": "Descreva brevemente o que sua empresa faz e como ela se diferencia…",
+    "productsServices": "Produtos e serviços",
+    "productsServicesPlaceholder": "Quais são os principais produtos ou serviços que você oferece?",
+    "positioning": "Posicionamento da marca",
+    "positioningPlaceholder": "Descreva o posicionamento único da sua marca no mercado…"
+  },
+  "step3": {
+    "validation": {
+      "nameRequired": "O nome da persona é obrigatório"
+    },
+    "title": "Seu Público-Alvo",
+    "description": "Sugerimos algumas personas com base na sua marca. Revise, edite ou adicione novas.",
+    "addPersona": "+ Adicionar persona",
+    "editPersona": "Editar",
+    "deletePersona": "Excluir",
+    "noPersonasError": "Adicione pelo menos uma persona para continuar.",
+    "personaName": "Nome",
+    "personaDescription": "Descrição",
+    "personaAgeRange": "Faixa etária",
+    "personaChannels": "Canais preferidos",
+    "personaPainPoints": "Dores / Pain points",
+    "aiGeneratedBadge": "Sugerido pela IA"
+  },
+  "step4": {
+    "title": "Conecte seus canais sociais",
+    "description": "Conecte os canais onde seu conteúdo será publicado.",
+    "connect": "Conectar",
+    "connected": "Conectado",
+    "reconnect": "Reconectar",
+    "disconnect": "Desconectar",
+    "connectError": "Falha na conexão. Tente novamente.",
+    "comingSoon": "Em breve",
+    "skipWarning": "Conectar canais habilita a demo personalizada. Você pode conectá-los depois em Configurações.",
+    "channels": {
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "linkedin": "LinkedIn",
+      "x": "X (Twitter)",
+      "tiktok": "TikTok"
+    }
+  },
+  "step5": {
+    "title": "Suas primeiras peças de conteúdo",
+    "loadingMessages": [
+      "Estudando sua marca…",
+      "Escrevendo as primeiras peças…",
+      "Gerando criativos…",
+      "Quase pronto…"
+    ],
+    "loadingSubtitle": "Isso leva apenas alguns instantes",
+    "feed": "Post de feed",
+    "story": "Story",
+    "copy": "Legenda / Copy",
+    "approve": "Aprovar",
+    "regenerate": "Regenerar",
+    "approved": "Aprovado ✓",
+    "brandVoiceScore": "Brand Voice Score",
+    "brandVoiceScoreNote": "Seu score cresce conforme você publica e aprova mais conteúdos.",
+    "goToDashboard": "Ir para o Dashboard",
+    "generateError": "Ocorreu um erro ao gerar o conteúdo. Por favor, tente novamente.",
+    "retry": "Tentar novamente"
+  }
+}

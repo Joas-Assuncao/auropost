@@ -1,0 +1,28 @@
+{
+  "title": "Performance",
+  "subtitle": "Como seus posts publicados estão performando nos últimos 30 dias.",
+  "backButton": "Voltar para o workspace",
+  "loading": "Carregando métricas...",
+  "empty": "Ainda estamos coletando. As primeiras métricas aparecem cerca de 24h após seu primeiro post publicado.",
+  "stats": {
+    "reach": "Alcance médio",
+    "engagementRate": "Engajamento médio",
+    "postsMeasured": "Posts medidos",
+    "bestFormat": "Melhor formato"
+  },
+  "topPosts": {
+    "title": "Melhores posts",
+    "concept": "Conceito",
+    "format": "Formato",
+    "reach": "Alcance",
+    "engagementRate": "Engajamento"
+  },
+  "byFormat": {
+    "title": "Engajamento por formato"
+  },
+  "formats": {
+    "editorial_photo": "Foto editorial",
+    "typographic_design": "Design tipográfico",
+    "mixed_media": "Mídia mista"
+  }
+}

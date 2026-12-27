@@ -1,0 +1,76 @@
+editorialPlans:
+  handler: src/main/functions/editorial/api.handler
+  description: Editorial plans CRUD — list, detail, unseen, mark-seen, approve, reject
+  timeout: 60
+  memorySize: 512
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref AiLambdaLayer
+    - !Ref PaymentsLambdaLayer
+  package:
+    patterns:
+      - "shared/**"
+      - "src/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+  environment:
+    CONTENT_GENERATE_IMAGES_WORKER_ARN:
+      Fn::GetAtt: [ContentGenerateImagesWorkerLambdaFunction, Arn]
+  events:
+    - httpApi:
+        method: GET
+        path: /workspaces/{workspace_id}/editorial-plans
+    - httpApi:
+        method: GET
+        path: /workspaces/{workspace_id}/editorial-plans/unseen
+    - httpApi:
+        method: GET
+        path: /editorial-plans/{plan_id}
+    - httpApi:
+        method: POST
+        path: /editorial-plans/{plan_id}/mark-seen
+    - httpApi:
+        method: POST
+        path: /editorial-plan-items/{item_id}/approve
+    - httpApi:
+        method: POST
+        path: /editorial-plan-items/{item_id}/reject
+    - httpApi:
+        method: POST
+        path: /editorial-plans/{plan_id}/replan
+
+editorialPlanWorker:
+  handler: src/main/functions/editorial/plan_worker.handler
+  description: SQS worker — generates monthly editorial plan (text only, no images)
+  memorySize: 1024
+  timeout: 600
+  layers:
+    - !Ref BaseDbLambdaLayer
+    - !Ref AiLambdaLayer
+    - !Ref IntegrationsLambdaLayer
+    - !Ref PaymentsLambdaLayer
+  package:
+    patterns:
+      - "shared/**"
+      - "src/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+
+editorialPlanExpiryWorker:
+  handler: src/main/functions/editorial/plan_expiry_worker.handler
+  description: Scheduled weekly — expires editorial plans past period_end and rejects pending items
+  memorySize: 512
+  timeout: 300
+  layers:
+    - !Ref BaseDbLambdaLayer
+  onError: !GetAtt WorkerDlq.Arn
+  package:
+    patterns:
+      - "shared/**"
+      - "src/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+  events:
+    - schedule:
+        rate: cron(0 3 ? * MON *)
+        enabled: true

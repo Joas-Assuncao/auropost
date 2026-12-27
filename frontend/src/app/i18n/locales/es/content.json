@@ -1,0 +1,221 @@
+{
+  "title": "Generar Contenido",
+  "subtitle": "Elige un workspace, escribe un tema y deja que la IA cree tu publicación",
+  "backButton": "Volver",
+  "form": {
+    "workspace": {
+      "label": "Workspace",
+      "placeholder": "Selecciona un workspace"
+    },
+    "topic": {
+      "label": "Tema",
+      "placeholder": "ej: Copa del Mundo, lanzamiento colección primavera, Black Friday"
+    },
+    "media": {
+      "label": "Medio",
+      "visual": "Visual",
+      "textual": "Textual"
+    },
+    "contentType": {
+      "label": "Formato",
+      "single": "Imagen única",
+      "carousel": "Carrusel",
+      "blogArticle": "Artículo de blog",
+      "emailCampaign": "Campaña de e-mail",
+      "videoScript": "Guion de video"
+    },
+    "slideCount": {
+      "label": "Número de slides (3 a 7)"
+    },
+    "withText": {
+      "on": "Textos que se complementan en cada slide",
+      "off": "Sin frases en las imágenes"
+    },
+    "targetKeywords": {
+      "label": "Palabras clave objetivo (opcional)",
+      "placeholder": "ej: café especial, tueste de café"
+    },
+    "wordCount": {
+      "label": "Extensión del artículo",
+      "option": "{{count}} palabras"
+    },
+    "objective": {
+      "label": "Objetivo",
+      "promotion": "Promoción",
+      "newsletter": "Newsletter",
+      "nurture": "Nutrición",
+      "reengagement": "Reactivación"
+    },
+    "includeHeroImage": {
+      "label": "Generar imagen destacada"
+    },
+    "duration": {
+      "label": "Duración",
+      "option": "{{count}}s"
+    },
+    "storyboard": {
+      "label": "Generar storyboard (un frame por beat)"
+    },
+    "imageModel": {
+      "label": "Modelo de imagen (interno)",
+      "default": "Predeterminado (fallback automático)",
+      "noReferenceWarning": "Este modelo no usa el logo/ancla de marca como referencia."
+    },
+    "submit": "Generar Contenido",
+    "submitting": "Generando..."
+  },
+  "status": {
+    "generating": "Generando tu contenido, por favor espera...",
+    "draft": "¡Contenido listo!",
+    "failed": "Error al generar contenido. Inténtalo de nuevo."
+  },
+  "result": {
+    "title": "Contenido Generado",
+    "titleLabel": "Título",
+    "captionLabel": "Caption"
+  },
+  "images": {
+    "title": "Selecciona las Imágenes",
+    "counter": "{{count}} de {{total}} seleccionadas",
+    "save": "Guardar selección",
+    "saved": "Guardado",
+    "none": "Aún no hay imágenes disponibles.",
+    "modelUsed": "Modelo usado: {{models}}"
+  },
+  "list": {
+    "title": "Contenidos Generados",
+    "backButton": "Volver al workspace",
+    "generateNew": "Generar nuevo contenido",
+    "loading": "Cargando contenidos...",
+    "loadMore": "Cargar más",
+    "loadingMore": "Cargando...",
+    "empty": "Aún no hay contenidos generados para este workspace.",
+    "status": {
+      "concept": "Concepto",
+      "generating": "Generando",
+      "draft": "Borrador",
+      "review": "Revisión",
+      "approved": "Aprobado",
+      "ready": "Listo",
+      "failed": "Fallido",
+      "archived": "Archivado"
+    },
+    "deleteAriaLabel": "Eliminar {{title}}",
+    "deleteConfirmTitle": "Eliminar contenido",
+    "deleteConfirmDescription": "¿Estás seguro de que deseas eliminar \"{{title}}\"? Esta acción no se puede deshacer.",
+    "deleteConfirmButton": "Eliminar",
+    "deleteCancelButton": "Cancelar"
+  },
+  "details": {
+    "backButton": "Volver a la lista",
+    "markReadyButton": "Marcar como listo",
+    "markingReady": "Guardando...",
+    "markReadyError": "No se pudo marcar el contenido como listo. Inténtalo de nuevo.",
+    "readyBadge": "Listo",
+    "regenerateButton": "Generar de nuevo",
+    "retryButton": "Intentar de nuevo",
+    "retrying": "Reanudando...",
+    "regenerateImagesButton": "Regenerar imágenes",
+    "regenerateImagesInstructionsLabel": "Ajuste (opcional)",
+    "regenerateImagesInstructionsPlaceholder": "ej: usa más colores, texto amarillo, menos verde",
+    "regenerateImagesHint": "Describe qué cambiar para que combine con tu feed. Déjalo vacío para generar nuevas variaciones con el mismo concepto.",
+    "regenerateImagesSubmit": "Regenerar",
+    "regenerateImagesCancel": "Cancelar",
+    "regeneratingImages": "Regenerando imágenes...",
+    "regenerateImagesError": "No se pudieron regenerar las imágenes. Inténtalo de nuevo.",
+    "scheduleButton": "Programar",
+    "editButton": "Editar",
+    "saveEdit": "Guardar",
+    "saving": "Guardando...",
+    "cancelEdit": "Cancelar edición",
+    "editFormTitle": "Editar contenido",
+    "titleLabel": "Título",
+    "editError": "No se pudo guardar. Inténtalo de nuevo.",
+    "images": "Imágenes",
+    "caption": "Caption",
+    "excerpt": "Resumen",
+    "articleBody": "Artículo",
+    "subjectVariants": {
+      "label": "Variantes de asunto"
+    },
+    "emailPreview": {
+      "title": "Vista previa",
+      "desktop": "Escritorio",
+      "mobile": "Móvil"
+    },
+    "videoTimeline": {
+      "title": "Cronología del guion",
+      "voiceover": "Locución",
+      "shotDirection": "Dirección de escena",
+      "bRoll": "B-roll",
+      "cta": "CTA",
+      "audioSuggestion": "Sugerencia de audio"
+    },
+    "emailActions": {
+      "title": "Usar esta campaña",
+      "subtitle": "Elige la opción según desde dónde vas a enviar.",
+      "copy": "Copiar",
+      "copied": "¡Copiado!",
+      "error": "No se pudo copiar. Inténtalo de nuevo o descarga el HTML.",
+      "formatted": {
+        "label": "Copiar e-mail formateado",
+        "hint": "Pega directo en Gmail, Outlook o Apple Mail — mantiene el diseño."
+      },
+      "html": {
+        "label": "Copiar código HTML",
+        "hint": "Para el modo \"Importar HTML\" de tu plataforma (Mailchimp, RD, Brevo)."
+      },
+      "subject": {
+        "label": "Copiar asunto",
+        "hint": "El asunto seleccionado, para el campo de asunto de la plataforma."
+      },
+      "plainText": {
+        "label": "Copiar texto plano",
+        "hint": "Versión alternativa solo en texto que piden las plataformas."
+      }
+    },
+    "seo": {
+      "title": "SEO",
+      "scoreLabel": "Puntaje SEO",
+      "noIssues": "No se encontraron problemas.",
+      "severity": {
+        "critical": "Crítico",
+        "warning": "Aviso",
+        "suggestion": "Sugerencia"
+      }
+    },
+    "export": {
+      "md": "Markdown",
+      "txt": "Texto",
+      "html": "HTML",
+      "error": "No se pudo exportar el contenido. Inténtalo de nuevo."
+    },
+    "similarBadge": "Concepto similar a {{count}} publicación(es) anterior(es)",
+    "similarModalTitle": "Publicaciones con concepto similar",
+    "similarModalClose": "Cerrar",
+    "similarModalViewPost": "Ver publicación"
+  },
+  "toast": {
+    "generatedTitle": "¡Contenido generado!",
+    "generatedDescription": "Tu contenido está listo para revisión.",
+    "failedTitle": "Error en la generación",
+    "failedDescription": "No se pudo generar el contenido. Inténtalo de nuevo."
+  },
+  "errors": {
+    "workspaceRequired": "Selecciona un workspace",
+    "topicRequired": "El tema es obligatorio",
+    "topicMinLength": "El tema debe tener al menos 3 caracteres",
+    "slideCountRange": "El número de slides debe estar entre 3 y 7",
+    "generic": "Algo salió mal. Inténtalo de nuevo."
+  },
+  "selector": {
+    "title": "Contenidos",
+    "subtitle": "Elige un workspace para ver sus contenidos",
+    "selectPrompt": "Elige un workspace para ver sus contenidos",
+    "loadingWorkspaces": "Cargando workspaces...",
+    "noWorkspaces": "Aún no tienes ningún workspace. Crea uno para comenzar a generar contenido.",
+    "createWorkspace": "Crear workspace",
+    "currentWorkspace": "Workspace: {{name}}",
+    "changeWorkspace": "Cambiar workspace"
+  }
+}

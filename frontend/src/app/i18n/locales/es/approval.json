@@ -1,0 +1,84 @@
+{
+  "approvers": {
+    "title": "Aprobadores",
+    "empty": "Ningún aprobador designado.",
+    "add": "Agregar aprobador",
+    "addModal": {
+      "title": "Designar aprobadores",
+      "placeholder": "Seleccione miembros del workspace",
+      "submit": "Designar",
+      "submitting": "Designando...",
+      "cancel": "Cancelar"
+    },
+    "noEligibleMembers": "No hay otros miembros elegibles para designar como aprobadores."
+  },
+  "history": {
+    "title": "Historial de aprobación",
+    "empty": "Sin eventos aún.",
+    "events": {
+      "requested": "Aprobación solicitada",
+      "approved": "Aprobado",
+      "rejected": "Rechazado",
+      "link_created": "Enlace externo generado",
+      "link_accessed": "Enlace externo accedido",
+      "link_expired": "Enlace externo expirado"
+    },
+    "actors": {
+      "internal_user": "{{name}}",
+      "external_client": "{{name}} (cliente externo)",
+      "system": "Sistema"
+    }
+  },
+  "externalLink": {
+    "title": "Aprobación externa",
+    "generate": "Generar enlace para cliente",
+    "modal": {
+      "title": "Generar enlace de aprobación externa",
+      "clientEmail": "Email del cliente (opcional)",
+      "clientEmailPlaceholder": "cliente@empresa.com",
+      "clientName": "Nombre del cliente (opcional)",
+      "clientNamePlaceholder": "Nombre del cliente",
+      "expiry": "Validez del enlace",
+      "days7": "7 días",
+      "days14": "14 días",
+      "days30": "30 días",
+      "submit": "Generar enlace",
+      "submitting": "Generando...",
+      "cancel": "Cancelar"
+    },
+    "created": {
+      "title": "¡Enlace generado!",
+      "warning": "Este enlace solo se muestra una vez. Cópielo y envíelo al cliente.",
+      "copy": "Copiar enlace",
+      "copied": "¡Copiado!",
+      "close": "Cerrar"
+    }
+  },
+  "portal": {
+    "loading": "Cargando contenido...",
+    "invalid": "Enlace inválido o no encontrado.",
+    "expired": "Este enlace ha expirado.",
+    "used": "Este enlace ya fue utilizado.",
+    "preview": "Vista previa del contenido",
+    "platform": "Plataforma",
+    "scheduledAt": "Fecha de publicación",
+    "caption": "Descripción",
+    "decide": {
+      "title": "Su evaluación",
+      "name": "Su nombre",
+      "namePlaceholder": "Nombre completo",
+      "email": "Su email",
+      "emailPlaceholder": "su@email.com",
+      "note": "Nota (opcional)",
+      "notePlaceholder": "Deje un comentario...",
+      "approve": "Aprobar",
+      "reject": "Rechazar",
+      "submitting": "Enviando..."
+    },
+    "success": {
+      "approved": "¡Contenido aprobado con éxito!",
+      "rejected": "Contenido rechazado.",
+      "message": "Gracias por su evaluación. El equipo ha sido notificado."
+    }
+  }
+}

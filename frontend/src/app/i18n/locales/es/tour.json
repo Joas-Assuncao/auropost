@@ -1,0 +1,53 @@
+{
+  "stepCounter": "Paso {{current}} de {{total}}",
+  "next": "Siguiente",
+  "prev": "Anterior",
+  "skip": "Omitir",
+  "done": "Finalizar",
+  "steps": {
+    "topbar": {
+      "title": "Barra superior",
+      "description": "Aquí puedes cambiar el tema, el idioma y ver notificaciones."
+    },
+    "workspaces": {
+      "title": "Workspaces",
+      "description": "Gestiona todos los workspaces de tu marca desde aquí."
+    },
+    "workspaceSelector": {
+      "title": "Workspace activo",
+      "description": "Cambia entre tus workspaces para gestionar su contenido."
+    },
+    "contents": {
+      "title": "Contenidos",
+      "description": "Crea y gestiona todas tus piezas de contenido aquí."
+    },
+    "ideasBank": {
+      "title": "Banco de ideas",
+      "description": "Guarda y organiza ideas de contenido para usar después."
+    },
+    "planning": {
+      "title": "Planificación",
+      "description": "Planifica tu estrategia de contenido para el workspace seleccionado."
+    },
+    "schedules": {
+      "title": "Programaciones",
+      "description": "Consulta y gestiona tus publicaciones programadas."
+    },
+    "calendar": {
+      "title": "Calendario",
+      "description": "Visualiza todo tu contenido programado en un calendario."
+    },
+    "channels": {
+      "title": "Canales",
+      "description": "Conecta y gestiona tus canales de redes sociales."
+    },
+    "settings": {
+      "title": "Configuración",
+      "description": "Configura tu cuenta y las preferencias del workspace."
+    },
+    "brandProfile": {
+      "title": "Perfil de marca",
+      "description": "Consulta y edita la identidad de tu marca y los datos de la cuenta."
+    }
+  }
+}

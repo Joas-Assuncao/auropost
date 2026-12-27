@@ -1,0 +1,135 @@
+{
+  "page": {
+    "title": "Banco de Ideas",
+    "subtitle": "Gestiona y organiza tus ideas de contenido",
+    "newIdea": "Nueva Idea",
+    "empty": "Sin ideas aún. ¡Crea tu primera idea!",
+    "emptyFiltered": "Ninguna idea coincide con los filtros seleccionados.",
+    "loadMore": "Cargar más",
+    "loadingMore": "Cargando...",
+    "results": "{{count}} idea(s)"
+  },
+  "status": {
+    "suggested": "Sugerida",
+    "approved": "Aprobada",
+    "in_calendar": "En Calendario",
+    "rejected": "Rechazada",
+    "archived": "Archivada"
+  },
+  "priority": {
+    "low": "Baja",
+    "medium": "Media",
+    "high": "Alta",
+    "urgent": "Urgente"
+  },
+  "channel": {
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
+    "twitter": "Twitter",
+    "tiktok": "TikTok"
+  },
+  "actions": {
+    "approve": "Aprobar",
+    "reject": "Rechazar",
+    "restore": "Restaurar",
+    "archive": "Archivar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "create": "Crear Idea",
+    "update": "Actualizar Idea",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "saving": "Guardando...",
+    "creating": "Creando..."
+  },
+  "form": {
+    "title": {
+      "label": "Título",
+      "placeholder": "ej: Anuncio de campaña de verano"
+    },
+    "description": {
+      "label": "Descripción",
+      "placeholder": "Describe la idea, contexto, objetivos..."
+    },
+    "priority": {
+      "label": "Prioridad",
+      "placeholder": "Selecciona prioridad"
+    },
+    "channels": {
+      "label": "Canales sugeridos"
+    },
+    "referenceUrl": {
+      "label": "URL de referencia",
+      "placeholder": "https://..."
+    },
+    "files": {
+      "label": "Archivos de referencia",
+      "hint": "Hasta 5 archivos (PNG, JPG, PDF — máx 10 MB cada uno)",
+      "dropHere": "Arrastra y suelta archivos aquí, o haz clic para seleccionar",
+      "dropActive": "Suelta para subir",
+      "uploading": "Subiendo...",
+      "uploaded": "Subido",
+      "remove": "Eliminar archivo",
+      "limitReached": "Se alcanzó el máximo de 5 archivos",
+      "typeError": "Solo se permiten archivos PNG, JPG y PDF",
+      "sizeError": "El archivo supera el límite de 10 MB"
+    },
+    "createTitle": "Nueva Idea",
+    "editTitle": "Editar Idea"
+  },
+  "filters": {
+    "status": "Filtrar por estado",
+    "priority": "Filtrar por prioridad",
+    "channel": "Filtrar por canal",
+    "search": "Buscar ideas...",
+    "all": "Todos",
+    "clear": "Limpiar filtros"
+  },
+  "card": {
+    "noChannels": "Sin canales definidos",
+    "noDescription": "Sin descripción",
+    "filesCount": "{{count}} archivo(s)",
+    "deleteConfirmTitle": "Eliminar idea",
+    "deleteConfirmDescription": "¿Estás seguro de que deseas eliminar \"{{title}}\"? Esta acción no se puede deshacer.",
+    "deleteConfirmButton": "Eliminar",
+    "deleteCancelButton": "Cancelar"
+  },
+  "selector": {
+    "title": "Seleccionar idea del Banco de Ideas",
+    "subtitle": "Elige una idea aprobada para usar como plantilla en la generación de contenido",
+    "searchPlaceholder": "Buscar ideas aprobadas...",
+    "empty": "No se encontraron ideas aprobadas.",
+    "emptyAction": "Ir al Banco de Ideas",
+    "emptyHint": "Aprueba algunas ideas primero para usarlas aquí.",
+    "channelFilter": "Filtrar por canal",
+    "select": "Usar esta idea",
+    "templateIndicator": "Plantilla: {{title}}",
+    "clearTemplate": "Quitar plantilla",
+    "fetchIdeas": "Buscar en Banco de Ideas"
+  },
+  "errors": {
+    "titleRequired": "El título es obligatorio",
+    "titleMaxLength": "El título no puede superar los 255 caracteres",
+    "descriptionRequired": "La descripción es obligatoria",
+    "priorityRequired": "La prioridad es obligatoria",
+    "invalidUrl": "Debe ser una URL válida",
+    "statusTransition": "Esta transición de estado no está permitida",
+    "generic": "Algo salió mal. Inténtalo de nuevo.",
+    "loadFailed": "Error al cargar ideas",
+    "createFailed": "Error al crear idea",
+    "updateFailed": "Error al actualizar idea",
+    "deleteFailed": "Error al eliminar idea"
+  },
+  "toast": {
+    "createdTitle": "¡Idea creada!",
+    "createdDescription": "Tu idea ha sido guardada.",
+    "updatedTitle": "¡Idea actualizada!",
+    "deletedTitle": "Idea eliminada.",
+    "statusChangedTitle": "¡Estado actualizado!",
+    "approvedDescription": "Idea aprobada.",
+    "rejectedDescription": "Idea rechazada.",
+    "restoredDescription": "Idea restaurada a Sugerida.",
+    "archivedDescription": "Idea archivada."
+  }
+}

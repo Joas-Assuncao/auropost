@@ -1,0 +1,232 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Typography */
+  --font-sans: 'Inter', sans-serif;
+  --font-headline: 'Instrument Serif', serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  /* Border radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1.5rem;
+
+  /* ── Auropost Design System — color tokens via CSS vars ── */
+  --color-primary: var(--c-primary);
+  --color-primary-container: var(--c-primary-container);
+  --color-primary-fixed: var(--c-primary-fixed);
+  --color-primary-fixed-dim: var(--c-primary-fixed-dim);
+  --color-on-primary: var(--c-on-primary);
+  --color-on-primary-container: var(--c-on-primary-container);
+  --color-on-primary-fixed: var(--c-on-primary-fixed);
+  --color-on-primary-fixed-variant: var(--c-on-primary-fixed-variant);
+  --color-inverse-primary: var(--c-inverse-primary);
+
+  --color-secondary: var(--c-secondary);
+  --color-secondary-container: var(--c-secondary-container);
+  --color-secondary-fixed: var(--c-secondary-fixed);
+  --color-secondary-fixed-dim: var(--c-secondary-fixed-dim);
+  --color-on-secondary: var(--c-on-secondary);
+  --color-on-secondary-container: var(--c-on-secondary-container);
+  --color-on-secondary-fixed: var(--c-on-secondary-fixed);
+  --color-on-secondary-fixed-variant: var(--c-on-secondary-fixed-variant);
+
+  --color-tertiary: var(--c-tertiary);
+  --color-tertiary-container: var(--c-tertiary-container);
+  --color-tertiary-fixed: var(--c-tertiary-fixed);
+  --color-tertiary-fixed-dim: var(--c-tertiary-fixed-dim);
+  --color-on-tertiary: var(--c-on-tertiary);
+  --color-on-tertiary-container: var(--c-on-tertiary-container);
+  --color-on-tertiary-fixed: var(--c-on-tertiary-fixed);
+  --color-on-tertiary-fixed-variant: var(--c-on-tertiary-fixed-variant);
+
+  --color-error: var(--c-error);
+  --color-error-container: var(--c-error-container);
+  --color-on-error: var(--c-on-error);
+  --color-on-error-container: var(--c-on-error-container);
+
+  --color-background: var(--c-background);
+  --color-surface: var(--c-surface);
+  --color-surface-dim: var(--c-surface-dim);
+  --color-surface-bright: var(--c-surface-bright);
+  --color-surface-container-lowest: var(--c-surface-container-lowest);
+  --color-surface-container-low: var(--c-surface-container-low);
+  --color-surface-container: var(--c-surface-container);
+  --color-surface-container-high: var(--c-surface-container-high);
+  --color-surface-container-highest: var(--c-surface-container-highest);
+  --color-surface-variant: var(--c-surface-variant);
+  --color-surface-tint: var(--c-surface-tint);
+
+  --color-on-background: var(--c-on-background);
+  --color-on-surface: var(--c-on-surface);
+  --color-on-surface-variant: var(--c-on-surface-variant);
+  --color-inverse-surface: var(--c-inverse-surface);
+  --color-inverse-on-surface: var(--c-inverse-on-surface);
+
+  --color-outline: var(--c-outline);
+  --color-outline-variant: var(--c-outline-variant);
+}
+
+/* ── Light theme (default) ── */
+:root {
+  --c-primary: #0052dc;
+  --c-primary-container: #0061ff;
+  --c-primary-fixed: #dbe1ff;
+  --c-primary-fixed-dim: #b4c5ff;
+  --c-on-primary: #ffffff;
+  --c-on-primary-container: #ffffff;
+  --c-on-primary-fixed: #00174b;
+  --c-on-primary-fixed-variant: #003ea8;
+  --c-inverse-primary: #b4c5ff;
+
+  --c-secondary: #0a4c6b;
+  --c-secondary-container: #c7e7ff;
+  --c-secondary-fixed: #c7e7ff;
+  --c-secondary-fixed-dim: #99cdf1;
+  --c-on-secondary: #ffffff;
+  --c-on-secondary-container: #00344c;
+  --c-on-secondary-fixed: #001e2e;
+  --c-on-secondary-fixed-variant: #0a4c6b;
+
+  --c-tertiary: #c73f00;
+  --c-tertiary-container: #ffdbd0;
+  --c-tertiary-fixed: #ffdbd0;
+  --c-tertiary-fixed-dim: #ffb59d;
+  --c-on-tertiary: #ffffff;
+  --c-on-tertiary-container: #5d1900;
+  --c-on-tertiary-fixed: #390c00;
+  --c-on-tertiary-fixed-variant: #832700;
+
+  --c-error: #ba1a1a;
+  --c-error-container: #ffdad6;
+  --c-on-error: #ffffff;
+  --c-on-error-container: #410002;
+
+  --c-background: #eef1f6;
+  --c-surface: #ffffff;
+  --c-surface-dim: #d8dde6;
+  --c-surface-bright: #ffffff;
+  --c-surface-container-lowest: #ffffff;
+  --c-surface-container-low: #ffffff;
+  --c-surface-container: #f5f7fb;
+  --c-surface-container-high: #ebeef4;
+  --c-surface-container-highest: #dde2eb;
+  --c-surface-variant: #e0e3ec;
+  --c-surface-tint: #0061ff;
+
+  --c-on-background: #1a1d22;
+  --c-on-surface: #1a1d22;
+  --c-on-surface-variant: #44474f;
+  --c-inverse-surface: #2c3138;
+  --c-inverse-on-surface: #f1f3f8;
+
+  --c-outline: #74777f;
+  --c-outline-variant: #c4c6cf;
+
+  /* Glass tints */
+  --glass-bg: rgba(255, 255, 255, 0.6);
+  --scrollbar-thumb: #c4c6cf;
+}
+
+/* ── Dark theme ── */
+.dark {
+  --c-primary: #b4c5ff;
+  --c-primary-container: #0061ff;
+  --c-primary-fixed: #dbe1ff;
+  --c-primary-fixed-dim: #b4c5ff;
+  --c-on-primary: #002a78;
+  --c-on-primary-container: #f1f2ff;
+  --c-on-primary-fixed: #00174b;
+  --c-on-primary-fixed-variant: #003ea8;
+  --c-inverse-primary: #0052dc;
+
+  --c-secondary: #99cdf1;
+  --c-secondary-container: #0a4c6b;
+  --c-secondary-fixed: #c7e7ff;
+  --c-secondary-fixed-dim: #99cdf1;
+  --c-on-secondary: #00344c;
+  --c-on-secondary-container: #88bbdf;
+  --c-on-secondary-fixed: #001e2e;
+  --c-on-secondary-fixed-variant: #0a4c6b;
+
+  --c-tertiary: #ffb59d;
+  --c-tertiary-container: #c73f00;
+  --c-tertiary-fixed: #ffdbd0;
+  --c-tertiary-fixed-dim: #ffb59d;
+  --c-on-tertiary: #5d1900;
+  --c-on-tertiary-container: #ffefeb;
+  --c-on-tertiary-fixed: #390c00;
+  --c-on-tertiary-fixed-variant: #832700;
+
+  --c-error: #ffb4ab;
+  --c-error-container: #93000a;
+  --c-on-error: #690005;
+  --c-on-error-container: #ffdad6;
+
+  --c-background: #0f141a;
+  --c-surface: #0f141a;
+  --c-surface-dim: #0f141a;
+  --c-surface-bright: #353941;
+  --c-surface-container-lowest: #0a0e15;
+  --c-surface-container-low: #181c23;
+  --c-surface-container: #1c2027;
+  --c-surface-container-high: #262a31;
+  --c-surface-container-highest: #31353c;
+  --c-surface-variant: #31353c;
+  --c-surface-tint: #b4c5ff;
+
+  --c-on-background: #dfe2ec;
+  --c-on-surface: #dfe2ec;
+  --c-on-surface-variant: #c2c6d9;
+  --c-inverse-surface: #dfe2ec;
+  --c-inverse-on-surface: #2c3138;
+
+  --c-outline: #8c90a2;
+  --c-outline-variant: #424656;
+
+  --glass-bg: rgba(24, 28, 35, 0.6);
+  --scrollbar-thumb: #31353c;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--c-background);
+  color: var(--c-on-background);
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+/* ── Glass morphism utility ── */
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}

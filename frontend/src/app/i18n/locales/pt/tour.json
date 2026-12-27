@@ -1,0 +1,53 @@
+{
+  "stepCounter": "Passo {{current}} de {{total}}",
+  "next": "Próximo",
+  "prev": "Anterior",
+  "skip": "Pular",
+  "done": "Concluir",
+  "steps": {
+    "topbar": {
+      "title": "Barra superior",
+      "description": "Aqui você pode trocar o tema, idioma e ver notificações."
+    },
+    "workspaces": {
+      "title": "Workspaces",
+      "description": "Gerencie todos os workspaces da sua marca por aqui."
+    },
+    "workspaceSelector": {
+      "title": "Workspace ativo",
+      "description": "Alterne entre seus workspaces para gerenciar o conteúdo de cada um."
+    },
+    "contents": {
+      "title": "Conteúdos",
+      "description": "Crie e gerencie todos os seus conteúdos aqui."
+    },
+    "ideasBank": {
+      "title": "Banco de ideias",
+      "description": "Guarde e organize ideias de conteúdo para usar depois."
+    },
+    "planning": {
+      "title": "Planejamento",
+      "description": "Planeje sua estratégia de conteúdo para o workspace selecionado."
+    },
+    "schedules": {
+      "title": "Agendamentos",
+      "description": "Veja e gerencie suas publicações agendadas."
+    },
+    "calendar": {
+      "title": "Calendário",
+      "description": "Visualize todo o seu conteúdo agendado em um calendário."
+    },
+    "channels": {
+      "title": "Canais",
+      "description": "Conecte e gerencie seus canais de redes sociais."
+    },
+    "settings": {
+      "title": "Configurações",
+      "description": "Configure sua conta e as preferências do workspace."
+    },
+    "brandProfile": {
+      "title": "Perfil da marca",
+      "description": "Veja e edite a identidade da sua marca e os dados da conta."
+    }
+  }
+}

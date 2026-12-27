@@ -1,0 +1,65 @@
+{
+  "welcome": "Bienvenido de nuevo,",
+  "onboardingPending": {
+    "title": "Tu onboarding aún no está terminado",
+    "description": "Completa la configuración de tu marca para desbloquear todas las funciones.",
+    "cta": "Finalizar onboarding del workspace"
+  },
+  "reconnectRequired": {
+    "title": "Reconecta una cuenta para seguir midiendo resultados",
+    "description": "Una cuenta conectada necesita ser reautorizada para habilitar la recolección de métricas de tus publicaciones.",
+    "cta": "Ver canales conectados"
+  },
+  "nav": {
+    "dashboard": "Panel",
+    "workspaces": "Workspaces",
+    "contents": "Contenidos",
+    "ideasBank": "Banco de Ideas",
+    "calendar": "Calendario",
+    "content": "Contenido",
+    "team": "Equipo",
+    "billing": "Facturación",
+    "settings": "Configuración",
+    "planning": "Planificación",
+    "schedules": "Programaciones",
+    "channels": "Canales",
+    "performance": "Rendimiento",
+    "comingSoon": "Próximamente",
+    "comingSoonBadge": "Pronto"
+  },
+  "topBar": {
+    "searchPlaceholder": "Buscar contenido, analíticas o equipo...",
+    "notifications": "Notificaciones",
+    "openTour": "Abrir recorrido guiado",
+    "premiumPlan": "Plan Premium"
+  },
+  "packageCard": {
+    "title": "Mi Paquete",
+    "used": "Usado",
+    "posts": "posts",
+    "resetIn": "Próximo reinicio en {{days}} días"
+  },
+  "recentDrafts": {
+    "title": "Últimos Borradores",
+    "viewAll": "VER TODO",
+    "empty": "Todavía no hay borradores aquí.",
+    "openDraft": "Abrir borrador {{title}}"
+  },
+  "nextPost": {
+    "title": "Próxima Publicación Programada",
+    "empty": "No hay publicaciones programadas por ahora.",
+    "openSchedule": "Ver programación"
+  },
+  "pendingApprovals": {
+    "title": "Pendiente de Aprobación",
+    "empty": "No hay programaciones pendientes de aprobación.",
+    "awaiting": "Pendiente"
+  },
+  "planReady": {
+    "title": "Planificación",
+    "empty": "No hay ningún plan listo para aprobación.",
+    "untitled": "Plan sin título",
+    "itemCount": "{{count}} elementos planificados",
+    "ready": "Listo para aprobación"
+  }
+}

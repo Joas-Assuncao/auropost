@@ -1,0 +1,28 @@
+{
+  "title": "Rendimiento",
+  "subtitle": "Cómo están performando tus publicaciones en los últimos 30 días.",
+  "backButton": "Volver al workspace",
+  "loading": "Cargando métricas...",
+  "empty": "Todavía estamos recolectando datos. Las primeras métricas aparecen unas 24h después de tu primera publicación.",
+  "stats": {
+    "reach": "Alcance promedio",
+    "engagementRate": "Interacción promedio",
+    "postsMeasured": "Publicaciones medidas",
+    "bestFormat": "Mejor formato"
+  },
+  "topPosts": {
+    "title": "Mejores publicaciones",
+    "concept": "Concepto",
+    "format": "Formato",
+    "reach": "Alcance",
+    "engagementRate": "Interacción"
+  },
+  "byFormat": {
+    "title": "Interacción por formato"
+  },
+  "formats": {
+    "editorial_photo": "Foto editorial",
+    "typographic_design": "Diseño tipográfico",
+    "mixed_media": "Medios mixtos"
+  }
+}

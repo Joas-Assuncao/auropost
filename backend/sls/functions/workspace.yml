@@ -1,0 +1,32 @@
+workspaceApi:
+  handler: src/main/functions/workspace/api.handler
+  description: Workspace — list, create, get, update, performance (nova arquitetura, zero FastAPI)
+  timeout: 29
+  memorySize: 512
+  layers:
+    - !Ref BaseDbLambdaLayer
+  environment:
+    LOGO_DESCRIBE_WORKER_ARN:
+      Fn::GetAtt: [LogoDescribeWorkerLambdaFunction, Arn]
+  package:
+    patterns:
+      - 'src/**'
+      - 'shared/**'
+      - '!**/__pycache__/**'
+      - '!**/*.pyc'
+  events:
+    - httpApi:
+        method: GET
+        path: /workspaces
+    - httpApi:
+        method: POST
+        path: /workspaces
+    - httpApi:
+        method: GET
+        path: /workspaces/{workspaceId}
+    - httpApi:
+        method: PATCH
+        path: /workspaces/{workspaceId}
+    - httpApi:
+        method: GET
+        path: /workspaces/{workspace_id}/performance

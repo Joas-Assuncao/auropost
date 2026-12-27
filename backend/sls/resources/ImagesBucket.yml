@@ -1,0 +1,35 @@
+ImagesBucket:
+  Type: AWS::S3::Bucket
+  DeletionPolicy: ${self:custom.cfnDeletionPolicy.${self:provider.stage}, 'Delete'}
+  Properties:
+    BucketName: ${self:service}-${self:provider.stage}-images-${aws:accountId}
+    OwnershipControls:
+      Rules:
+        - ObjectOwnership: BucketOwnerEnforced
+    PublicAccessBlockConfiguration:
+      BlockPublicAcls: true
+      IgnorePublicAcls: true
+      BlockPublicPolicy: false
+      RestrictPublicBuckets: false
+    CorsConfiguration:
+      CorsRules:
+        - AllowedHeaders: ["*"]
+          AllowedMethods: [GET, HEAD]
+          AllowedOrigins: ["*"]
+          MaxAge: 3600
+
+ImagesBucketPolicy:
+  Type: AWS::S3::BucketPolicy
+  Properties:
+    Bucket: !Ref ImagesBucket
+    PolicyDocument:
+      Statement:
+        - Sid: PublicReadGetObject
+          Effect: Allow
+          Principal: "*"
+          Action: s3:GetObject
+          Resource:
+            Fn::Join:
+              - ""
+              - - Fn::GetAtt: [ImagesBucket, Arn]
+                - "/*"

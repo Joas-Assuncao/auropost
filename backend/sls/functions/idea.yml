@@ -1,0 +1,35 @@
+ideaApi:
+  handler: src/main/functions/idea/api.handler
+  description: Ideas — list, get, create, update, update-status, delete, presigned-url (nova arquitetura, zero FastAPI)
+  timeout: 29
+  memorySize: 512
+  layers:
+    - !Ref BaseDbLambdaLayer
+  package:
+    patterns:
+      - "src/**"
+      - "shared/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+  events:
+    - httpApi:
+        method: GET
+        path: /ideas
+    - httpApi:
+        method: GET
+        path: /ideas/{idea_id}
+    - httpApi:
+        method: POST
+        path: /ideas
+    - httpApi:
+        method: PATCH
+        path: /ideas/{idea_id}
+    - httpApi:
+        method: PATCH
+        path: /ideas/{idea_id}/status
+    - httpApi:
+        method: DELETE
+        path: /ideas/{idea_id}
+    - httpApi:
+        method: POST
+        path: /ideas/{idea_id}/reference-files/presigned-url

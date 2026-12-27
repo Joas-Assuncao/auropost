@@ -1,0 +1,43 @@
+# Serverless Framework
+.serverless/
+.serverless_plugins/
+
+# AWS SAM
+.aws-sam/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfstate.*.backup
+.terraform.lock.hcl
+
+# CDK
+cdk.out/
+cdk.context.json
+
+# Pulumi
+Pulumi.*.yaml.bak
+
+# Generic deploy/cache
+.cache/
+.tmp/
+tmp/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Worktrees efêmeras criadas por agentes de IA (cópia completa do repo, ~8 MB)
+.claude/worktrees/

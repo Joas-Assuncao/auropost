@@ -1,0 +1,29 @@
+{
+  "loading": "Loading...",
+  "cover": {
+    "format": {
+      "single": "Image",
+      "carousel": "Carousel",
+      "blog_article": "Article",
+      "email_campaign": "E-mail",
+      "video_script": "Script"
+    },
+    "imageUnavailable": "Image unavailable",
+    "generatingImage": "Generating image…"
+  },
+  "password": {
+    "show": "Show password",
+    "hide": "Hide password"
+  },
+  "actions": {
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "signingOut": "Signing out..."
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "toggleToLight": "Switch to light theme",
+    "toggleToDark": "Switch to dark theme"
+  }
+}

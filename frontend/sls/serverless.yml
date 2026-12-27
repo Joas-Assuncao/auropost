@@ -1,0 +1,40 @@
+service: auropost-web
+
+useDotenv: true
+
+custom:
+  cfnDeletionPolicy:
+    prod: Retain
+    dev: Delete
+    staging: Delete
+  webDomain: ${env:WEB_DOMAIN, ''}
+  webAcmCertArn: ${env:WEB_ACM_CERT_ARN, ''}
+
+provider:
+  name: aws
+  region: sa-east-1
+  stage: ${opt:stage, 'dev'}
+
+resources:
+  Resources:
+    WebBucket: ${file(./resources/WebBucket.yml):WebBucket}
+    WebBucketPolicy: ${file(./resources/WebBucket.yml):WebBucketPolicy}
+    WebOriginAccessControl: ${file(./resources/WebDistribution.yml):WebOriginAccessControl}
+    WebDistribution: ${file(./resources/WebDistribution.yml):WebDistribution}
+
+  Outputs:
+    WebBucketName:
+      Value:
+        Ref: WebBucket
+      Export:
+        Name: ${self:service}-${self:provider.stage}-WebBucketName
+    WebDistributionId:
+      Value:
+        Ref: WebDistribution
+      Export:
+        Name: ${self:service}-${self:provider.stage}-WebDistributionId
+    WebDistributionDomain:
+      Value:
+        Fn::GetAtt: [WebDistribution, DomainName]
+      Export:
+        Name: ${self:service}-${self:provider.stage}-WebDistributionDomain

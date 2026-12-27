@@ -1,0 +1,16 @@
+{
+  "subtitle": "Visualiza los posts programados del mes",
+  "empty": "No hay posts programados para este mes",
+  "today": "Hoy",
+  "prevMonth": "Mes anterior",
+  "nextMonth": "Mes siguiente",
+  "weekdays": {
+    "sun": "Dom",
+    "mon": "Lun",
+    "tue": "Mar",
+    "wed": "Mié",
+    "thu": "Jue",
+    "fri": "Vie",
+    "sat": "Sáb"
+  }
+}

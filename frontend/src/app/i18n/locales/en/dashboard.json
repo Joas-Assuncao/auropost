@@ -1,0 +1,65 @@
+{
+  "welcome": "Welcome back,",
+  "onboardingPending": {
+    "title": "Your onboarding isn't finished yet",
+    "description": "Complete your brand setup to unlock every feature.",
+    "cta": "Finish workspace onboarding"
+  },
+  "reconnectRequired": {
+    "title": "Reconnect an account to keep measuring results",
+    "description": "A connected account needs to be reauthorized so we can collect metrics for your posts.",
+    "cta": "View connected channels"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "workspaces": "Workspaces",
+    "contents": "Contents",
+    "ideasBank": "Ideas Bank",
+    "calendar": "Calendar",
+    "content": "Content",
+    "team": "Team",
+    "billing": "Billing",
+    "settings": "Settings",
+    "planning": "Planning",
+    "schedules": "Schedules",
+    "channels": "Channels",
+    "performance": "Performance",
+    "comingSoon": "Coming soon",
+    "comingSoonBadge": "Soon"
+  },
+  "topBar": {
+    "searchPlaceholder": "Search content, analytics, or team...",
+    "notifications": "Notifications",
+    "openTour": "Open guided tour",
+    "premiumPlan": "Premium Plan"
+  },
+  "packageCard": {
+    "title": "My Package",
+    "used": "Used",
+    "posts": "posts",
+    "resetIn": "Next reset in {{days}} days"
+  },
+  "recentDrafts": {
+    "title": "Recent Drafts",
+    "viewAll": "VIEW ALL",
+    "empty": "No drafts here yet.",
+    "openDraft": "Open draft {{title}}"
+  },
+  "nextPost": {
+    "title": "Next Scheduled Post",
+    "empty": "No posts scheduled yet.",
+    "openSchedule": "View schedule"
+  },
+  "pendingApprovals": {
+    "title": "Pending Approval",
+    "empty": "No schedules awaiting approval.",
+    "awaiting": "Pending"
+  },
+  "planReady": {
+    "title": "Planning",
+    "empty": "No plan ready for approval.",
+    "untitled": "Untitled plan",
+    "itemCount": "{{count}} planned items",
+    "ready": "Ready for approval"
+  }
+}

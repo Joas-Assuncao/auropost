@@ -1,0 +1,31 @@
+socialApi:
+  handler: src/main/functions/social/api.handler
+  description: Social integrations — list, connect start/callback, disconnect (nova arquitetura, zero FastAPI)
+  timeout: 29
+  memorySize: 512
+  layers:
+    - !Ref BaseDbLambdaLayer
+  environment:
+    EDITORIAL_PLAN_WORKER_ARN:
+      Fn::GetAtt: [EditorialPlanWorkerLambdaFunction, Arn]
+    EXTERNAL_POSTS_SYNC_WORKER_ARN:
+      Fn::GetAtt: [ExternalPostsSyncWorkerLambdaFunction, Arn]
+  package:
+    patterns:
+      - "src/**"
+      - "shared/**"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+  events:
+    - httpApi:
+        method: GET
+        path: /workspaces/{workspace_id}/integrations
+    - httpApi:
+        method: GET
+        path: /workspaces/{workspace_id}/integrations/{platform}/connect
+    - httpApi:
+        method: GET
+        path: /integrations/oauth/{platform}/callback
+    - httpApi:
+        method: DELETE
+        path: /workspaces/{workspace_id}/integrations/{platform}
